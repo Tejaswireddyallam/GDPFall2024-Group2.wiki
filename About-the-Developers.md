@@ -10,7 +10,7 @@ This will have the details about GDP- 1 Group 2 member details
 ### Keerthi Kamidi
 
 **Github Username     :** Kamidi21<br><br>
-**Link to Guthub Page :**  [https://github.com/Tejaswireddyallam](https://github.com/Kamidi21)<br><br>
+**Link to Guthub Page :**  [https://github.com/Kamidi21](https://github.com/Kamidi21)<br><br>
 **Strengths**         :    Basic experience in  Java, SQL, Python and designing web applications.<br><br>
 **Interests**         :    Cloud computing, Machine Learning and software development.<br><br>
 
