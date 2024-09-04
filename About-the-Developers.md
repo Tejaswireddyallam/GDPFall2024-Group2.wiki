@@ -12,5 +12,29 @@ This will have the details about GDP- 1 Group 2 member details
 **Github Username     :** Kamidi21<br><br>
 **Link to Guthub Page :**  [https://github.com/Kamidi21](https://github.com/Kamidi21)<br><br>
 **Strengths**         :    Basic experience in  Java, SQL, Python and designing web applications.<br><br>
-**Interests**         :    Cloud computing, Machine Learning and software development.<br><br>
+**Interests**         :    Cloud computing, Machine Learning and software development.<br><hr>
+
+### Nikitha Sri Garapati
+
+**Github Username     :** nikithasri-168<br><br>
+**Link to Guthub Page :**  [https://github.com/nikithasri-168](https://github.com/nikithasri-168)<br><br>
+**Strengths**         :    Basic experience in Java, JavaScript, and databases.<br><br>
+**Interests**         :    Software development.<br><hr>
+
+### Asha Noorbasha
+
+**Github Username     :** noorbashaasha<br><br>
+**Link to Guthub Page :**  [https://github.com/noorbashaasha](https://github.com/noorbashaasha)<br><br>
+**Strengths**         :    Basic experience in Salesforce Marketing Cloud, Java, SQL, Python, Data bases.<br><br>
+**Interests**         :    Cloud computing, web development and software development.<br><hr>
+
+### Tirumala Arikatla
+
+**Github Username     :** TirumalaArikatla<br><br>
+**Link to Guthub Page :**  [https://github.com/TirumalaArikatla](https://github.com/TirumalaArikatla)<br><br>
+**Strengths**         :    I had experience in Object oriented programing language, HTML, CSS, Java script and React JS.<br><br>
+**Interests**         :    I had interest in machine learning concepts.<br><hr>
+
+
+
 
