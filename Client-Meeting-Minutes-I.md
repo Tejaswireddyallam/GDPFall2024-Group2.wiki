@@ -7,11 +7,14 @@ This page will have the Client Meeting Minutes 1 happened on 09/04/2024<br>
      Nikitha Sri Garapati\
      Asha Noorbasha\
      Tirumala Arikatla\
+
 **2. Meeting agenda <br>**
 We presented the Requirements Engineering document and had a discussion on the topic. Last week, our team completed an analysis covering what Requirements Engineering entails, its activities, functional and non-functional requirements, role assignments, project artifacts, and the key aspects to consider when interacting with clients.<br>
+
 **3. Specific questions asked (and who asked them)**<br>
 **Client :** Asked about the References pattern and citations?<br>
 **Client :** Asked about each members roles in the project. Who will be part of which roles?<br>
+
 **4. Specific answers given (and who gave them)<br>**
 **Client :** Asked about each members roles in the project. Who will be part of which roles?<br>
 **Answer Given (Team Members)** : Team members told to client about their roles and responsibilities in the project and their contributions in documentation.
@@ -21,6 +24,7 @@ We presented the Requirements Engineering document and had a discussion on the t
  * We decided to create Project Repository and wiki pages for our project documentation
  * We decided to discuss about problem statement and project charter
  * We decided to document everything as wiki pages in created project repository<br>
+
 
 **6. When is the next meeting (no more than two weeks away)<br>**
 The next meeting is expected to be on 09/09/2024 or 09/11/2024.
