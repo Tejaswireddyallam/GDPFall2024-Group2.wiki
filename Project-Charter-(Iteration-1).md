@@ -1,1 +1,3 @@
-E
+## Project Charter - Telemedicine Application
+## Brief summary of the problem <br>
+The current healthcare system for telemedicine is fragmented and inefficient, requiring patients to manage consultations, prescriptions, and medical records across multiple platforms. This leads to long wait times, missed appointments, and incomplete medical records, particularly impacting those with mobility issues or in remote areas. Prescription management is also problematic, with frequent delays and communication breakdowns between doctors and pharmacies. Additionally, many platforms lack compliance with security regulations putting sensitive patient data at risk. These inefficiencies create barriers to timely, secure, and effective healthcare.
