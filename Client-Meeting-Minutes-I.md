@@ -13,7 +13,7 @@ We presented the Requirements Engineering document and had a discussion on the t
 **Client :** Asked about the References pattern and citations?<br>
 **Client :** Asked about each members roles in the project. Who will be part of which roles?<br>
 **4. Specific answers given (and who gave them)<br>**
-**Client :** Asked about each members roles in the project. Who will be part of which roles?
+**Client :** Asked about each members roles in the project. Who will be part of which roles?<br>
 **Answer Given (Team Members)** : Team members told to client about their roles and responsibilities in the project and their contributions in documentation.
 
 **5. Action items: what have you decided you will show the client in your next meeting<br>**
