@@ -18,7 +18,7 @@ We presented the Requirements Engineering document and had a discussion on the t
 * We decided to give correct references format in the Requirements Engineering Document.
 * We decided to create Project Repository and wiki pages for our project documentation
 * We decided to discuss about problem statement and project charter
-* We decided to document everything as wiki pages in created project repository
+* We decided to document everything as wiki pages in created project repository<br>
 **6. When is the next meeting (no more than two weeks away)<br>**
 The next meeting is expected to be on next week
 
