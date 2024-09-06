@@ -1,1 +1,11 @@
 ### Problem with current system
+The current healthcare system for patients to consult with doctors, manage prescriptions, and access medical records is inefficient and often fragmented. Many patients are required to visit healthcare facilities in person for consultations, leading to long wait times and the inconvenience of travel, which can be particularly burdensome for individuals with mobility issues or those living in remote areas.
+
+
+On top of that, patients often have a hard time using different systems for booking appointments, getting reminders, and managing their medical records. Without a single, easy-to-use platform, they have to juggle between various providers and systems, which can lead to missed appointments or incomplete records.
+
+Managing prescriptions is another area with many issues. Patients often face delays or problems getting their prescriptions due to miscommunication between doctors and pharmacies or trouble handling refills. The current systems also don't always provide real-time updates, so patients may need to follow up with providers or pharmacies several times.There are also big concerns about security and privacy, especially when it comes to medical records and consultations. Many platforms don't fully follow strict rules like HIPAA, which can put sensitive patient information at risk.
+
+The current telemedicine and healthcare management systems lack a unified, secure, and efficient platform that ensures high availability for important consultations, smooth communication, and effective handling of patient data. This fragmented approach hinders timely care, lowers patient satisfaction, and reduces overall healthcare efficiency.
+
+Recognizing these shortcomings highlights that today’s healthcare and telemedicine practices are outdated, making it difficult for patients to manage their medical needs in a secure and efficient way. However, this statement focuses solely on identifying these issues without discussing potential solutions or improvements.
