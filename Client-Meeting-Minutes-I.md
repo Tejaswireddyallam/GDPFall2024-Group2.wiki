@@ -18,7 +18,7 @@ We presented the Requirements Engineering document and had a discussion on the t
 
 **4. Specific answers given (and who gave them)<br>**
 The below are answers given for above questions in order.
-**Answer Given (Tejaswi and Keerthi)** : We told the references where we got from and few URLs which we need to specify about authors, page numbers, publisher name, Titles and any conferences.
+**Answer Given (Tejaswi and Keerthi)** : We told the references where we got from and few URLs which we need to specify about authors, page numbers, publisher name, Titles and any conferences.<br>
 **Answer Given (Team Members)** : Team members told to client about their roles and responsibilities in the project and their contributions in documentation.<br>
 **Answer Given(Client)** : Client given a demo on how to create wiki pages and shown us what links we need to include in home pages.
 
