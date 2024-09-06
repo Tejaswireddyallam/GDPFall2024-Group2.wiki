@@ -15,6 +15,10 @@ We presented the Requirements Engineering document and had a discussion on the t
 **4. Specific answers given (and who gave them)<br>**
 
 **5. Action items: what have you decided you will show the client in your next meeting<br>**
+* We decided to give correct references format in the Requirements Engineering Document.
+* We decided to create Project Repository and wiki pages for our project documentation
+* We decided to discuss about problem statement and project charter
+* We decided to document everything as wiki pages in created project repository
 **6. When is the next meeting (no more than two weeks away)<br>**
 The next meeting is expected to be on next week
 
