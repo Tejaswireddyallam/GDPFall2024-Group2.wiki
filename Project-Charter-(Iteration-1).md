@@ -12,7 +12,8 @@ Improving the current telemedicine system will make the client’s work more eff
 ## Functional Requirements
 This system provides a comprehensive framework for managing various aspects of healthcare and telemedicine services. It includes functionalities for user management, appointment scheduling, and consultation management, ensuring a seamless experience for both patients and doctors. Key features include secure video and audio consultations, digital prescriptions, and medical records management. The system also integrates payment processing, notifications, and advanced search options to enhance user convenience. Additional features encompass ratings and reviews, robust security measures, and detailed analytics. The admin panel allows for effective oversight and system management, while a dedicated help and support section ensures users receive assistance and can provide feedback easily.
 
-Please click the link below to access more details.<br>
+Please click the link below to access more details about Functional Requirements.<br>
+[Functional Requirements](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements)
 
 
 
