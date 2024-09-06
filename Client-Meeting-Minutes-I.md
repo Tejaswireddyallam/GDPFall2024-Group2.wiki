@@ -13,7 +13,9 @@ We presented the Requirements Engineering document and had a discussion on the t
 **Client :** Asked about the References pattern and citations?<br>
 **Client :** Asked about each members roles in the project. Who will be part of which roles?<br>
 **4. Specific answers given (and who gave them)<br>**
+
 **5. Action items: what have you decided you will show the client in your next meeting<br>**
 **6. When is the next meeting (no more than two weeks away)<br>**
+The next meeting is expected to be on next week
 
 
