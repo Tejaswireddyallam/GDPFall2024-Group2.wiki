@@ -1,4 +1,4 @@
-### Issues with current system
+
 The current healthcare system for patients to consult with doctors, manage prescriptions, and access medical records is inefficient and often fragmented. Many patients are required to visit healthcare facilities in person for consultations, leading to long wait times and the inconvenience of travel, which can be particularly burdensome for individuals with mobility issues or those living in remote areas.
 
 **Challenges with Appointment and Medical Record Management**<br>
