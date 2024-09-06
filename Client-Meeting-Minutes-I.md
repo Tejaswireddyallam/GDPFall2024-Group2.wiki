@@ -19,6 +19,7 @@ We presented the Requirements Engineering document and had a discussion on the t
  * We decided to create Project Repository and wiki pages for our project documentation
  * We decided to discuss about problem statement and project charter
  * We decided to document everything as wiki pages in created project repository<br>
+
 **6. When is the next meeting (no more than two weeks away)<br>**
 The next meeting is expected to be on next week(09/09/2024 or 09/11/2024)
 
