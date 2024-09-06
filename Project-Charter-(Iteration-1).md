@@ -1,3 +1,18 @@
-## Project Charter - Telemedicine Application
+# Project Charter - Telemedicine Application (09/06/2024)
 ## Brief summary of the problem <br>
 The current healthcare system for telemedicine is fragmented and inefficient, requiring patients to manage consultations, prescriptions, and medical records across multiple platforms. This leads to long wait times, missed appointments, and incomplete medical records, particularly impacting those with mobility issues or in remote areas. Prescription management is also problematic, with frequent delays and communication breakdowns between doctors and pharmacies. Additionally, many platforms lack compliance with security regulations putting sensitive patient data at risk. These inefficiencies create barriers to timely, secure, and effective healthcare.
+
+## Motivation for solving the problem (how will this improve the client's workflow?)
+Improving the current telemedicine system will make the client’s work more efficient by making processes easier and enhancing the quality of healthcare delivery. Implementing a unified, integrated Application will:
+* Cut Wait Times and Enhance Access:  By bringing consultations, prescriptions, and medical records together in one system, patients can get timely care without having to visit in person, which is especially helpful for those with mobility issues or living in remote areas.
+* Improve How Appointments and Records Are Managed:  A central platform will make scheduling appointments, sending reminders, and managing records easier, which will lower the chances of missed appointments and ensure that medical records are thorough and easily accessible.
+* Improve Prescription Management: Real-time updates and improved communication between doctors and pharmacies will reduce delays and misunderstandings, making the prescription process smoother and ensuring that medications are accessed promptly.
+* Strengthen Data Security and Compliance: By following strict security regulations, the new system will protect sensitive patient data, tackle existing privacy issues, and build greater trust in the platform.
+
+
+
+
+
+
+
+
