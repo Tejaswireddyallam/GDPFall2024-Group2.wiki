@@ -8,8 +8,9 @@ This page will have the Client Meeting Minutes 1 happened on 09/04/2024<br>
      Asha Noorbasha\
      Tirumala Arikatla\
 **2. Meeting agenda <br>**
-We have showcased the Requirements engineering document and We have a discussion about Requirements Engineering. As our team completed analysis about Requirements Engineering last week regarding what is requiremensts engineering,its activities.The functional and non functional Requirements,who will be part of which roles,project artifacts,the key things we need to identify when interacting with client.
+We presented the Requirements Engineering document and had a discussion on the topic. Last week, our team completed an analysis covering what Requirements Engineering entails, its activities, functional and non-functional requirements, role assignments, project artifacts, and the key aspects to consider when interacting with clients.<br>
 **3. Specific questions asked (and who asked them)<br>**
+
 **4. Specific answers given (and who gave them)<br>**
 **5. Action items: what have you decided you will show the client in your next meeting<br>**
 **6. When is the next meeting (no more than two weeks away)<br>**
