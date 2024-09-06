@@ -8,7 +8,7 @@ On top of that, patients often have a hard time using different systems for book
 Managing prescriptions is another area with many issues. Patients often face delays or problems getting their prescriptions due to miscommunication between doctors and pharmacies or trouble handling refills. The current systems also don't always provide real-time updates, so patients may need to follow up with providers or pharmacies several times. 
 
 **Security and Privacy Concerns**<br>
-There are also big concerns about security and privacy, especially when it comes to medical records and consultations. Many platforms don't fully follow strict rules like HIPAA, which can put sensitive patient information at risk.
+There are also big concerns about security and privacy, especially when it comes to medical records and consultations. Many platforms don't fully follow strict rules, which can put sensitive patient information at risk.
 
 **Lack of a Unified and Efficient System**<br>
 The current telemedicine and healthcare management systems lack a unified, secure, and efficient platform that ensures high availability for important consultations, smooth communication, and effective handling of patient data. This fragmented approach hinders timely care, lowers patient satisfaction, and reduces overall healthcare efficiency.
