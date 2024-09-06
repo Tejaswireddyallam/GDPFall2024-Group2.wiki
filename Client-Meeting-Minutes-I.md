@@ -6,7 +6,7 @@ This page will have the Client Meeting Minutes 1 happened on 09/04/2024<br>
      Keerthi Kamidi\
      Nikitha Sri Garapati\
      Asha Noorbasha\
-     Tirumala Arikatla\
+     Tirumala Arikatla
 
 **2. Meeting agenda <br>**
 We presented the Requirements Engineering document and had a discussion on the topic. Last week, our team completed an analysis covering what Requirements Engineering entails, its activities, functional and non-functional requirements, role assignments, project artifacts, and the key aspects to consider when interacting with clients.<br>
