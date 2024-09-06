@@ -10,7 +10,7 @@ This page will have the Client Meeting Minutes 1 happened on 09/04/2024<br>
 **2. Meeting agenda <br>**
 We presented the Requirements Engineering document and had a discussion on the topic. Last week, our team completed an analysis covering what Requirements Engineering entails, its activities, functional and non-functional requirements, role assignments, project artifacts, and the key aspects to consider when interacting with clients.<br>
 **3. Specific questions asked (and who asked them)**<br>
-**Client :**Asked about the References pattern and citations?
+**Client :**Asked about the References pattern and citations?<br>
 **Client :** Asked about each members roles in the project. Who will be part of which roles?<br>
 **4. Specific answers given (and who gave them)<br>**
 **5. Action items: what have you decided you will show the client in your next meeting<br>**
