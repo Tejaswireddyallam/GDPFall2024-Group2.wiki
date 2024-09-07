@@ -15,6 +15,16 @@ This system provides a comprehensive framework for managing various aspects of h
 Please click the link below to access more details about Functional Requirements.<br>
 [Functional Requirements](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements)
 
+## Roles in the Project
+**Business Analyst :** Tejaswi Allam <br>
+**System Analyst :** Keerthi Kamidi<br>
+**Stakeholders :** Tirumala Arikatla, Asha Noorbasha <br>
+**Project Manager :** Tejaswi Allam<br>
+**Developers :** Tejaswi Allam, Nikitha Sri Garapati, Keerthi Kamidi<br>
+**Quality Assurance :** Tirumala Arikatla, Nikitha Sri Garapati<br>
+**Requirement Engineers/Configuration Managers :** Keerthi Kamidi , Asha Noorbasha.
+
+
 
 
 
