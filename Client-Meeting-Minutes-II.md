@@ -8,4 +8,6 @@ Nikitha Sri Garapati <br>
 Asha Noorbasha <br>
 Tirumala Arikatla <br>
 
-**2.Meeting Agenda**
+**2.Meeting Agenda**<br>
+During the meeting, we presented details about the developer team involved in the project and recap the key points from the previous client meeting. We reviewed the draft problem statement and the draft of the Functional Requirements. Additionally, we planed to discuss the initial project charter prepared for this meeting, followed by an open floor for questions and feedback from the client. <br>
+
