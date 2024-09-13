@@ -18,6 +18,10 @@ During the meeting, we presented details about the developers involved in the pr
 **Keerthi** : Please clarify the functional requirements we need to include from the project details document.<br>
 **Asha, Nikitha and Tirumala**   : Could you provide feedback on the project charter and its sections?<br>
 
+**4. Specific answers given (and who gave them)** <br>
+**Tejaswi:** Informed the client about the current problems users are facing and explained how we plan to address these issues with the video call feature in our application.
+
+
 
 
 
