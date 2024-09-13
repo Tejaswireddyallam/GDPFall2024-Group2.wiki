@@ -9,5 +9,15 @@ Asha Noorbasha <br>
 Tirumala Arikatla <br>
 
 **2.Meeting Agenda**<br>
-During the meeting, we presented details about the developer team involved in the project and recap the key points from the previous client meeting. We reviewed the draft problem statement and the draft of the Functional Requirements. Additionally, we planed to discuss the initial project charter prepared for this meeting, followed by an open floor for questions and feedback from the client. <br>
+During the meeting, we presented details about the developers involved in the project and recap the key points from the previous client meeting. We reviewed the draft problem statement and the draft of the Functional Requirements. Additionally, we planned to discuss the initial project charter prepared for this meeting, followed by an open floor for questions and feedback from the client. <br>
+
+**3. Specific questions asked (and who asked them)**<br>
+**Client :** Can you provide details regarding the video call feature in the application?<br>
+**Client :** Could you provide an overview of the application and outline the features you plan to include?<br>
+**Tejaswi** : Could you review the problem statement and let us know if there are any updates?<br>
+**Keerthi** : Please clarify the functional requirements we need to include from the project details document.<br>
+**Asha, Nikitha and Tirumala**   : Could you provide feedback on the project charter and its sections?<br>
+
+
+
 
