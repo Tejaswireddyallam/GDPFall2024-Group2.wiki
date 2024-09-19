@@ -77,6 +77,9 @@ The below are few questions we can ask
 
 
 **References**<br>
+1. Pope, M., & Sillito, J. (2024). Post-incident action items: Crossroads of requirements engineering and software evolution. _Proceedings of the 1st 
+     IEEE/ACM Workshop on<br>&nbsp;&nbsp; Multi-Disciplinary, Open, and RElevant Requirements Engineering_,1-7. https//: doi.org/10.1145/3643666.3648578
+2. Safayeni, F., Duimering, P. R., Zheng, K., Derbentseva, N., Poile, C., & Ran, B. (2008). Requirements engineering in new product development. _Communications of the<br>&nbsp;&nbsp; ACM, 51_(3), 77–82. https://doi.org/10.1145/1325555.1325570
 
 
 
