@@ -83,7 +83,7 @@ The below are few questions we can ask
 4. Malan, R., & Bredemeyer, D. (2001). Functional requirements and use cases. _Bredemeyer Consulting_, 335-1653. Retrieved <br>&nbsp;&nbsp;&nbsp;September 18, 2024. www.bredemeyer.com/pdf_files/functreq.pdf<br>
 5. Mairiza, D., Zowghi, D., & Nurmuliani, N. (2010, March). An investigation into the notion of non-functional requirements. _In<br>&nbsp;&nbsp;&nbsp; Proceedings of the 2010 ACM symposium on applied computing_, 311-317. https://doi.org/10.1145/1774088.1774143 <br>
 6. Krusche, S., & Schreiber, A. (2020). Publish or perish, but do not forget your software artifacts. _Empirical Software<br>&nbsp;&nbsp;&nbsp; Engineering, 25_(4), 1837-1860. http://doi:10.1007/s10664-019-09774-5.<br>
-7. Umber, A., Naweed, M. S., Bashir, T., & Bajwa, I. S. (2012). Requirements elicitation methods. _Advanced Materials Research,<br>&nbsp;&nbsp;&nbsp; 433_, 6000-6006.
+7. Umber, A., Naweed, M. S., Bashir, T., & Bajwa, I. S. (2012). Requirements elicitation methods. _Advanced Materials Research,<br>&nbsp;&nbsp;&nbsp; 433_, 6000-6006. https://doi.org/10.4028/www.scientific.net/amr.433-440.6000
 
 
 
