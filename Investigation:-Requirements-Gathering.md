@@ -78,7 +78,7 @@ The below are few questions we can ask
 
 **References**<br>
 1. Pope, M., & Sillito, J. (2024). Post-incident action items: Crossroads of requirements engineering and software evolution. <br>&nbsp;&nbsp;_Proceedings of the 1st IEEE/ACM Workshop on Multi-Disciplinary, Open, and RElevant Requirements Engineering_.1-7. &nbsp;https://doi.org/10.1145/3643666.3648578
-2. Safayeni, F., Duimering, P. R., Zheng, K., Derbentseva, N., Poile, C., & Ran, B. (2008). Requirements engineering in new product <br>&nbsp;&nbsp;development. _Communications of the<br>&nbsp;&nbsp; ACM, 51_(3), 77–82. https://doi.org/10.1145/1325555.1325570<br>
+2. Safayeni, F., Duimering, P. R., Zheng, K., Derbentseva, N., Poile, C., & Ran, B. (2008). Requirements engineering in new<br>&nbsp;&nbsp; product development. _Communications of the ACM, 51_(3), 77–82. https://doi.org/10.1145/1325555.1325570<br>
 3. Ayoola, B. (2023). Evaluation of stakeholder mapping and personas for sustainable software development. _2023 IEEE/ACM <br>&nbsp;&nbsp;45th International Conference on Software<br>&nbsp;&nbsp; Engineering: Companion Proceedings (ICSE-Companion)_.270-272. https://doi.org/10.1109/ICSE-Companion58688.2023.00073.<br>
 
 
