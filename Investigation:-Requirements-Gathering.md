@@ -80,7 +80,8 @@ The below are few questions we can ask
 1. Pope, M., & Sillito, J. (2024). Post-incident action items: Crossroads of requirements engineering and software evolution. <br>&nbsp;&nbsp;&nbsp;_Proceedings of the 1st IEEE/ACM Workshop on Multi-Disciplinary, Open, and RElevant Requirements Engineering_, 1-7. &nbsp;&nbsp;https://doi.org/10.1145/3643666.3648578
 2. Safayeni, F., Duimering, P. R., Zheng, K., Derbentseva, N., Poile, C., & Ran, B. (2008). Requirements engineering in new<br>&nbsp;&nbsp;&nbsp; product development. _Communications of the ACM, 51_(3), 77–82. https://doi.org/10.1145/1325555.1325570<br>
 3. Ayoola, B. (2023). Evaluation of stakeholder mapping and personas for sustainable software development. _2023 IEEE/ACM <br>&nbsp;&nbsp;&nbsp;45th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)_, 270-272. &nbsp;&nbsp;https://doi.org/10.1109/ICSE-Companion58688.2023.00073.<br>
-4. Malan, R., & Bredemeyer, D. (2001). Functional requirements and use cases. _Bredemeyer Consulting_, 335-1653. Retrieved <br>&nbsp;&nbsp;&nbsp;September 18, 2024. www.bredemeyer.com/pdf_files/functreq.pdf
+4. Malan, R., & Bredemeyer, D. (2001). Functional requirements and use cases. _Bredemeyer Consulting_, 335-1653. Retrieved <br>&nbsp;&nbsp;&nbsp;September 18, 2024. www.bredemeyer.com/pdf_files/functreq.pdf<br>
+5. Mairiza, D., Zowghi, D., & Nurmuliani, N. (2010, March). An investigation into the notion of non-functional requirements. _In Proceedings of the 2010 ACM symposium on applied computing_, 311-317. https://doi.org/10.1145/1774088.1774143
 
 
 
