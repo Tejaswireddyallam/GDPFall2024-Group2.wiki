@@ -9,5 +9,6 @@ This will have the documentation related to Telemedicine Application.The below a
 * [Project Charter (Iteration-1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1))
 * [Client Meeting Minutes 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-II)
 * [Functional Requirements List (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1))
+* [Functional Requirements List (Iteration 1) ‐ Updated](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1)-%E2%80%90-Updated)
 * [Use Cases (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Use-Cases-(Iteration-1))
 * [List of Proposed Prototypes](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/List-of-Proposed-Prototypes)
