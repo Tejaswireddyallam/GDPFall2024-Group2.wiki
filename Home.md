@@ -1,14 +1,16 @@
-### Telemedicine Application - Group 2
-
+## Telemedicine Application - Group 2
 
 This will have the documentation related to Telemedicine Application.The below are links to individual Items.<br>
-* [About the Developers](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/About-the-Developers)
-* [Investigation: Requirements Gathering](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Investigation:-Requirements-Gathering)
-* [Client Meeting Minutes 1](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-I)
-* [Problem Statement( Draft 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Problem-Statement(Draft-1))
-* [Project Charter (Iteration-1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1))
-* [Client Meeting Minutes 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-II)
-* [Functional Requirements List (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1))
-* [Use Cases (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Use-Cases-(Iteration-1))
-* [List of Proposed Prototypes](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/List-of-Proposed-Prototypes)
-* [Functional Requirements List (Iteration 1) ‐ Updated](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1)-%E2%80%90-Updated)
+ * [About the Developers](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/About-the-Developers)
+ * [Investigation: Requirements Gathering](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Investigation:-Requirements-Gathering)
+ * [Problem Statement( Draft 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Problem-Statement(Draft-1))
+ * [Project Charter (Iteration-1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1))
+ * Client Meeting Minutes
+      * [Client Meeting Minutes 1](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-I)
+      * [Client Meeting Minutes 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-II)
+ * Functional Requirements
+      * [Functional Requirements List (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1))
+     * [Functional Requirements List (Iteration 1) ‐ Updated](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1)-%E2%80%90-Updated)
+ * [Use Cases (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Use-Cases-(Iteration-1))
+ * [List of Proposed Prototypes](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/List-of-Proposed-Prototypes)
+
