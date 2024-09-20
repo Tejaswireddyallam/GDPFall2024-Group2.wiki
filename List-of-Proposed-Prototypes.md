@@ -27,6 +27,7 @@
 * Medical Records Management: Access, upload, and manage medical records, including lab reports, diagnostic images.
 * Settings: Update personal or professional information.
 * Secure Messaging Platform: Allows encrypted communication between patients and doctors for consultations, follow-up questions, or clarifications.<br>
+* Pharmacy details: It will have some list of pharmacies.
 
 ### Prototype 4:   Doctor Search and Appointment Booking<br>
 **Description :** It has doctor search, appointment booking, and appointment management functionalities into one streamlined system for both patients and doctors. <br>
