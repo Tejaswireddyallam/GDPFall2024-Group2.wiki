@@ -2,15 +2,17 @@
 
 ### Use Case 1 : User Login
 **Actor:** Patient, Doctor <br>
-**Goal:** To access the telemedicine application securely using registered credentials.<br>
-**Preconditions:** The user must have a registered account.<br>
+**Goal:** The goal of this use case is to allow both patients and doctors to securely access the telemedicine application using their registered credentials.<br>
+**Preconditions:** The user must already have a registered account with valid credentials (email and password).<br>
 **Input:**<br>
-* Email address
-* Password <br>
+* The user must provide the email address associated with their registered account.
+* The user must enter their correct account password. <br>
 
 **Input Interactions:**
-* Enter email address and password into the login fields.
-* Click the "Login" button.<br>
+* The user enters their registered email address and password into the corresponding fields on the login page.
+* After entering the credentials, the user clicks the "Login" button to submit the information for authentication.
+* If the user has forgotten their password, they can click on the "Forgot Password" link to initiate the password recovery process.
+<br>
 
 **Expected Output:**
 * Successful login redirects the user to the Professional Dashboard.
@@ -18,51 +20,57 @@
 <hr>
 
 ### Use Case 2: New User Registration
-**Actor:** New User<br>
-**Goal:** To create a new account in the application, either as a patient or a doctor.<br>
+**Actor:** New User (Patient or Doctor)<br>
+**Goal:** To allow a new user to create an account in the telemedicine application, selecting their role as either a patient or a doctor.<br>
 **Preconditions:** None (new user).<br>
 **Input:**
-* User type (Patient or Doctor)
-* Relevant personal or professional information<br>
+* The user must specify whether they are registering as a patient or a doctor.
+* Patients provide details such as full name, contact information, age, gender, and address.
+* Doctors provide details such as full name, contact information, qualifications, specialty, and availability.<br>
 
 **Input Interactions:**
-* Enter required details based on the selected user type.
-* Click the "Sign Up" button to submit the information.<br>
+* The user selects their role (Patient or Doctor) on the registration page.
+* They proceed to fill in the required fields, providing personal or professional information based on their selected user type.
+* The user creates a secure password to protect their account.
+* Finally, the user clicks the "Sign Up" button to submit the registration form.<br>
 
 **Expected Output:**
-* New account is created, and the user is directed to the login page.
+* The system creates the user’s new account and confirms the registration with a message. The user is then directed to the login page, where they can log in using their newly created credentials.
+* If any required fields are missing or incorrect, the system displays an error message, prompting the user to correct the information and resubmit the form.
 <hr>
 
 ### Use Case 3: Search Doctor
 **Actor:** Patient<br>
-**Goal:**  To find doctors based on specific criteria.<br>
-**Preconditions:** User must be logged in.<br>
+**Goal:**  The goal of this use case is to allow patients to find doctors by entering specific search criteria such as name, specialization, location, or language.<br>
+**Preconditions:** The patient must be logged into the telemedicine application.<br>
 **Input:**
 * Search criteria (name, specialization, location, language)<br>
 
 **Input Interactions:**
-* Enter search criteria.
-* Click "Search" button.<br>
+* The patient enters the desired search criteria in the search bar.
+* After specifying the criteria, the patient clicks the "Search" button to execute the query.<br>
 
 **Expected Output:**
-* ist of doctors matching the search criteria is displayed.
+*  A list of doctors that match the patient's search criteria is displayed, including relevant information such as their name, specialization, location, and available appointment slots.
+* If no doctors match the criteria, the system displays a message indicating that no results were found and offers suggestions to refine the search.
 <hr>
 
 ### Use Case 4: Appointment Scheduling
 **Actor:** Patient<br>
-**Goal:** To book an appointment with a selected doctor.<br>
-**Preconditions:** The user must be logged in and have access to a list of available doctors.<br>
+**Goal:** The goal of this use case is to allow a patient to book an appointment with a selected doctor based on available time slots.<br>
+**Preconditions:** The patient must be logged into the telemedicine application. A list of available doctors must be accessible for selection.<br>
 **Input:**
-* Selected doctor
-* Preferred date and time<br>
+* Selected doctor: The doctor with whom the patient wants to book an appointment.
+* The date and time slot the patient wishes to select for the appointment.<br>
 
 **Input Interactions:**
-* Search for and select a doctor.
-* Choose a suitable time slot.
-* Confirm the appointment.<br>
+* The patient searches for a doctor and selects the desired doctor from the list of available doctors..
+* The patient selects a suitable date and time slot from the doctor's available schedule.
+* The patient confirms the appointment by clicking the "Confirm" button.<br>
 
 **Expected Output:**
-* Appointment is successfully booked, and confirmation(Notification)is sent to both the patient and the doctor.
+* The appointment is successfully booked, and a confirmation notification is sent to both the patient and the doctor via email or SMS.
+* If the selected time slot is no longer available, the system prompts the patient to choose a different time slot.
 <hr>
 
 ### Use Case 5: Appointment Reminders
@@ -88,47 +96,57 @@
 
 ### Use Case 6: Video Consultation
 **Actor:** Patient, Doctor<br>
-**Goal:** To conduct a real-time video consultation.<br>
-**Preconditions:** An appointment must be scheduled.<br>
+**Goal:** The goal of this use case is to enable a real-time video consultation between a patient and a doctor.<br>
+**Preconditions:** An appointment must be scheduled and confirmed for the consultation.<br>
 **Input:**
-* Click "Join Call" button for the scheduled appointment<br>
+* Click "Join Call" button: Both the patient and doctor click the "Join Call" button for their scheduled appointment.<br>
 
 **Input Interactions:**
-* Access the video consultation interface.
-* Start or join the call.<br>
+* Both the patient and doctor access the video consultation interface upon clicking the "Join Call" button.
+* They initiate or join the call, which enables the video and audio communication features for the consultation.<br>
 
 **Expected Output:**
-* Video and audio communication is enabled for the consultation.
+* Video and audio communication are enabled, allowing the patient and doctor to conduct the consultation in real-time.
 <hr>
 
 ### Use Case 7: Prescription Management
 **Actor:** Doctor, Patient<br>
-**Goal:** To generate, view, and manage prescriptions.<br>
-**Preconditions:** The doctor must have conducted a consultation.<br>
+**Goal:** The goal of this use case is to generate, view, and manage prescriptions effectively within the telemedicine application.<br>
+**Preconditions:** The doctor must have completed a consultation with the patient.<br>
 **Input:**
-* Prescription details<br>
+*Prescription details: Information including medication names, dosages, and instructions.<br>
 
 **Input Interactions:**
-* Doctor creates and sends the prescription.
-* Patient views or downloads the prescription.<br>
+* The doctor creates a digital prescription after the consultation.
+* The doctor submits the prescription through the application, making it available to the patient.
+* The patient accesses their account to view or download the prescription.
+* The patient may also share the prescription with a pharmacy directly from the application.<br>
 
 **Expected Output:**
-* Digital prescription is created and available for the patient to view, download, or share with pharmacies.
+* A digital prescription is successfully created and stored in the patient's account.
+* The prescription is accessible for the patient to view, download, or share with pharmacies as needed.
 <hr>
 
 ### Use Case 8: Medical Records Management
 **Actor:** Patient, Doctor<br>
-**Goal:** To securely store, access, and manage medical records.<br>
-**Preconditions:** Users must have medical records to manage.<br>
+**Goal:** The goal of this use case is to securely store, access, and manage medical records within the telemedicine application to ensure accurate and continuous patient care.<br>
+**Preconditions:** Users must have medical records available for upload or management.<br>
 **Input:**
-* Upload or view medical records<br>
+* Upload or view medical records: Information including lab reports, diagnostic images, consultation notes, and other health-related documents.<br>
 
 **Input Interactions:**
-* Upload new records or access existing ones.
-* View and manage records.<br>
+* Patient:
+  * Uploads new medical records to their account.
+  * Accesses and views their stored medical records.
+  * Manages their records by organizing, updating, or deleting as needed.
+* Doctor:
+  * Accesses medical records uploaded by the patient.
+  * Updates or adds new records based on consultations or treatments.
+  * Manages the records by reviewing and making necessary adjustments to support patient care.
 
 **Expected Output:**
-* Medical records are updated and accessible as needed, improving continuity of care.
+* Medical records are securely stored and updated in the application.
+* Both the patient and doctor can access, view, and manage records as needed, ensuring continuity of care and accurate health records.**
 <hr>
 
 ### Use Case 8: Secure Messaging for Consultations
