@@ -146,7 +146,7 @@
 
 **Expected Output:**
 * Medical records are securely stored and updated in the application.
-* Both the patient and doctor can access, view, and manage records as needed, ensuring continuity of care and accurate health records.**
+* Both the patient and doctor can access, view, and manage records as needed, ensuring continuity of care and accurate health records.
 <hr>
 
 ### Use Case 8: Secure Messaging for Consultations
@@ -165,9 +165,34 @@
 **Expected Output:**
 * Patient: Receives secure feedback or clarifications from the doctor.
 * Doctor: Provides follow-up care, monitors progress, and advises further steps if needed.
+<hr>
 
+### Use Case 9: Update Profile and Logout
+**Actor:** Patient, Doctor<br>
+**Goal:** To update personal or professional information in the application and securely log out of the account.<br>
+**Preconditions:** The user must be logged into the telemedicine application.<br>
+**Input:**
+* Profile Update: New or updated personal details such as name, contact information, address, and profile picture.
+* Logout: Initiation of the logout process.<br>
 
+**Input Interactions:**
+* Update Profile:
+  * The user navigates to the profile settings page.
+  * The user enters or modifies their personal or professional details.
+  * The user saves the changes, which are then updated in the application.
+* Logout:
+  * The user clicks the "Logout" button.
+  * The system processes the logout request and securely terminates the user session.
 
+**Expected Output:**
+* The user’s profile information is updated in the system, reflecting the latest changes.
+* The user is logged out of the application.
+* The user is redirected to the login page or the application’s home page, depending on the design.
+
+<br>
+### Use Case Diagram
+
+![Telemedicine Usecase](https://github.com/user-attachments/assets/0f0e14e5-489e-44e3-b7f0-2945a6eafdc1)
 
 
 
