@@ -190,9 +190,8 @@
 * The user is redirected to the login page or the application’s home page, depending on the design.
 
 <br>
+
 ### Use Case Diagram
 
-![Telemedicine Usecase](https://github.com/user-attachments/assets/0f0e14e5-489e-44e3-b7f0-2945a6eafdc1)
-
-
+![Telemedicine Usecase](https://github.com/user-attachments/assets/c744142a-1c3c-48ee-90bb-50276b30b7d0)
 
