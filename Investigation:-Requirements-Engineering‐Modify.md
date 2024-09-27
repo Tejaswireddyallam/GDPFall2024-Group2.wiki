@@ -1,4 +1,3 @@
-# Investigation: Requirements Engineering
 **1. What is requirements engineering?**<br>
 Requirements engineering is an ongoing, iterative process that involves refining and improving the understanding of a software system’s requirements. This refinement process includes continuous interaction between key elements: domain assumptions, system requirements, and the detailed implementation plan. After incidents or issues arise, analysis plays a crucial role in this iterative process by providing opportunities to revisit and correct any incorrect assumptions, identify any gaps or missing requirements, and address any problems within the system’s specifications or implementation [1].<br>
 
