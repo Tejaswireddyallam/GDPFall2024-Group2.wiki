@@ -13,6 +13,7 @@ The non-functional requirements for the telemedicine app focus on ensuring secur
 * Video calls and chats should be encrypted to ensure privacy and prevent unauthorized access.
 * Medical records and personal information must be securely stored and transmitted using strong encryption protocols.
 * The system must provide a secure messaging platform for consultations or follow-up questions, with end-to-end encryption for all communication.
+* The app must comply with HIPAA (Health Insurance Portability and Accountability Act) regulations for handling medical records, ensuring data privacy and security.
 <br>
 
 **Usability** <br>
