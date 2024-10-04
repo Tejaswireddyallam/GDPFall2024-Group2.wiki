@@ -189,6 +189,34 @@
 * The user is logged out of the application.
 * The user is redirected to the login page or the application’s home page, depending on the design.
 
+<hr>
+
+### Use Case 8: Administration(User management)
+**Actor:** Admin<br>
+**Goal:** To allow the admin to manage users (patients and doctors), troubleshoot system issues, and ensure smooth operation of the telemedicine application<br>
+**Preconditions:** 
+* The admin must be logged into the telemedicine application.
+* There must be users (patients and doctors) registered in the system.
+* The system may encounter issues such as user complaints, system errors, or performance issues.<br>
+
+**Input:**
+* **User Management** : User selection (patient or doctor),Action (approve, deactivate, delete).
+* **Troubleshooting** : Issue reports (e.g., login failure, video call connection issues, prescription errors).<br>
+  Admin selects the reported issue and initiates troubleshooting steps <br>
+
+**Input Interactions:** <br>
+  The admin selects a specific issue to investigate, such as: <br>
+* Login issues: Resets passwords, reviews account activity.
+* Video consultation issues: Checks connection logs, ensures the video module is functioning correctly.
+* Prescription errors: Verifies prescription data, ensures it aligns with the consultation record.
 <br>
+
+**Expected Output:**
+* The system issue is resolved (e.g., login restored, video consultation fixed, prescription error corrected).
+* The admin can mark the issue as "resolved," and can send an email to the affected user.
+* If the issue cannot be resolved immediately, it is escalated to technical support, and the user is informed.
+
+<br>
+
 
 ### Use Case Diagram
