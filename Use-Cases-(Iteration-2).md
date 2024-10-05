@@ -220,3 +220,4 @@
 
 
 ### Use Case Diagram
+![Telemedicine Use case updated](https://github.com/user-attachments/assets/e41b2f63-8f36-42c2-aee4-6e8194348e7d)
