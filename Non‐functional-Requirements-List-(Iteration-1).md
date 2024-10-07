@@ -21,7 +21,7 @@ The non-functional requirements for the telemedicine app focus on ensuring secur
 <br>
 
 **Data Consistency** <br>
-* Ensure automatic synchronization of data across all devices in real-time to maintain up-to-date information for users accessing the app from different platforms.<br>
+* Any changes to medical records or appointments should reflect in real-time across all user devices and doctor systems.<br>
 
 **Scalability** <br>
 * The telemedicine app must be scalable to accommodate an increasing number of users, consultations, and appointments without affecting system performance, ensuring smooth operation during peak loads and allowing for seamless integration with additional servers or cloud resources as demand grows.
