@@ -23,7 +23,7 @@ The Telemedicine Application will store and manage the following types of data: 
 
 **Appointments**<br>
 * AppointmentID (P.K)
-* UserID (F.K) (References User)
+* PatientID (F.K) (References User)
 * DoctorID (F.K) (References User with Role = Doctor)
 * Date & Time
 * Status (Confirmed, Cancelled, Rescheduled)
@@ -50,3 +50,10 @@ The Telemedicine Application will store and manage the following types of data: 
 * ReceiverID (F.K) (References User)
 * Content
 * Timestamp
+
+**Pharmacy** <br>
+* PharmacyID (PK)
+* Name
+* Location
+* Contact Info
+
