@@ -139,9 +139,10 @@ Only authorized services and applications can connect to the database. Connectio
    * Medical records are stored securely, and access is controlled via role-based restrictions.<br>
 
 **9. Appointment Reminders and Notifications**
-* Table: ```Appointments```
+* Table: ```Appointments```, ```Notifications```
 * Fields: 
    * Reminders will reference ```Date & Time``` in Appointments.<br>
+   * Notification delivery details may be stored in a separate notification table.<br>
 
 
    
