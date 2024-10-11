@@ -3,7 +3,7 @@
 The Telemedicine Application will store and manage the following types of data: <br>
 
 **Patient** <br>
-* PatientID (P.K) 
+* PatientID (P.K) - 
 * Name 
 * Email 
 * Password
