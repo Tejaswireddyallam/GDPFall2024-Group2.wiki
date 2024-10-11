@@ -93,23 +93,23 @@ Only authorized services and applications can connect to the database. Connectio
 **1. User Registration and Management**
 * Table: ```Patient```, ```Doctor```
 * Fields: 
-    * Patient.PatientID, Doctor.DoctorID (to uniquely identify users)
-    * Patient.Name, Doctor.Name, Contact Info, Email (to store user details)
-    * Role (to distinguish between patients and doctors)
-    * Password (for login, securely hashed)
-    * Doctor.Specialization, Doctor.Qualification, Doctor.Availability (for doctor profile and availability)
-    * Updating qualifications, contact info, etc. would update the relevant fields in the Doctor and Patient tables.<br>
+    * ```Patient.PatientID```, ```Doctor.DoctorID``` (to uniquely identify users)
+    * ```Patient.Name```, ```Doctor.Name```, ```Contact Info```, ```Email``` (to store user details)
+    * ```Role``` (to distinguish between patients and doctors)
+    * ```Password``` (for login, securely hashed)
+    * ```Doctor.Specialization```, ```Doctor.Qualification```, ```Doctor.Availability``` (for doctor profile and availability)
+    * ```Updating qualifications```, ```contact info```, etc. would update the relevant fields in the Doctor and Patient tables.<br>
 
 **2. Appointments Management**
 * Table: ```Appointments```
 * Fields: 
-   * AppointmentID, PatientID, DoctorID, Date & Time, Status (Confirmed, Cancelled, Rescheduled)
+   * ```AppointmentID```, ```PatientID```, ```DoctorID```, ```Date & Time```, ```Status``` (Confirmed, Cancelled, Rescheduled)
    * Bookings, rescheduling, and cancellations will update the Date & Time and Status fields accordingly.<br>
 
 **3. Search Functionality**
 * Table: ```Doctor```
 * Fields: 
-   * Doctor.Name, Doctor.Specialization (to store searchable doctor information)<br>
+   * ```Doctor.Name```, ```Doctor.Specialization```(to store searchable doctor information)<br>
 
 **4. Video and Audio Communication**
 * This functionality doesn’t directly map to data storage but would use live streaming infrastructure.<br>
@@ -117,31 +117,31 @@ Only authorized services and applications can connect to the database. Connectio
 **5. Prescription Management**
 * Table: ```Prescriptions```,```Medical Records```
 * Fields: 
-   * PrescriptionID, AppointmentID, DoctorID, PatientID, Medication Details, Dosage, Date
-   * Uploaded reports and prescriptions are stored in the Upload File Path field in Medical Records.<br>
+   * ```PrescriptionID```, ```AppointmentID```, ```DoctorID```, ```PatientID```, ```Medication Details```, ```Dosage```, ```Date```
+   * Uploaded reports and prescriptions are stored in the ```Upload File Path``` field in Medical Records.<br>
 
 **6. Pharmacy List**
 * Table: ```Pharmacy```
 * Fields: 
-   * PharmacyID, Pharmacy.Name, Pharmacy.Location, Pharmacy.Contact Info
+   * ```PharmacyID```, ```Pharmacy.Name```, ```Pharmacy.Location```, ```Pharmacy.Contact Info```
    * This data will be fetched to display the list of pharmacies.<br>
 
 **7. Secure Messaging Platform**
 * Table: ```Messages```
 * Fields: 
-   * MessageID, SenderID, ReceiverID, Content, Timestamp
+   * ```MessageID```, ```SenderID```, ```ReceiverID```, ```Content```, ```Timestamp```
    * These fields store message details. Sender and receiver are referenced from either the PatientID or DoctorID.<br>
 
 **8. Store Medical Records**
 * Table: ```Medical Records```
 * Fields: 
-   * RecordID, PatientID, DoctorID, Consultation Notes, Upload File Path
+   * ```RecordID```, ```PatientID```, ```DoctorID```, ```Consultation Notes```, ```Upload File Path```
    * Medical records are stored securely, and access is controlled via role-based restrictions.<br>
 
 **9. Appointment Reminders and Notifications**
 * Table: ```Appointments```
 * Fields: 
-   * Reminders will reference Date & Time in Appointments, and notification delivery details may be stored in a separate notification management table if needed.<br>
+   * Reminders will reference ```Date & Time``` in Appointments.<br>
 
 
    
