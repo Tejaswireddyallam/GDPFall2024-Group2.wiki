@@ -8,7 +8,7 @@ The Telemedicine Application will store and manage the following types of data: 
 * Email 
 * Password
 * Contact Info 
-* Role (Patient or Doctor)
+* Role (Patient)
 * Address
 
 **Doctor** <br>
@@ -17,9 +17,10 @@ The Telemedicine Application will store and manage the following types of data: 
 * Email
 * Password
 * Contact Info
-* Role (Patient or Doctor)
-* Specialization (for Doctor)
-* Qualifications (for Doctor)
+* Availability
+* Role (Doctor)
+* Specialization 
+* Qualifications 
 
 **Appointments**<br>
 * AppointmentID (P.K)
@@ -60,7 +61,8 @@ The Telemedicine Application will store and manage the following types of data: 
 
 ### ER Diagram
 
-![ER Diagram](https://github.com/user-attachments/assets/d29ec385-06cb-40f4-88d3-4f33ecadcaab)
+![ER_Diagram](https://github.com/user-attachments/assets/7245dc24-a758-4274-a8bd-3937634edb85)
+
 <hr>
 
 ### Initial Plans to Secure Data
