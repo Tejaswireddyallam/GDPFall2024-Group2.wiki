@@ -5,8 +5,8 @@ The non-functional requirements for the telemedicine app focus on ensuring secur
 **Performance** <br>
 * The app must ensure low-latency video streaming to provide a seamless consultation experience, with minimal delay during live video consultations.
 * The app must be accessible 24/7, with minimal downtime, ensuring high availability for critical consultations, especially in emergency situations.
-* Appointment scheduling, prescription management, and record retrieval operations should be completed in less than 5 seconds under normal load conditions.
-* Strong authentication mechanisms must be implemented to prevent unauthorized access.<br>
+* Appointment scheduling, prescription management, and record retrieval operations should be completed in less than 5 seconds under normal load conditions.<br>
+
 
 
 **Security** <br>
