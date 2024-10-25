@@ -90,6 +90,10 @@ The Telemedicine Application will store and manage the following types of data: 
 ![ER_Telemedice_Updated](https://github.com/user-attachments/assets/545fbfdf-7ec8-499a-a2e9-664c4d2f03e8)
 
 <hr>
+
+### Initial Plans to Secure Data
+**1. Access Restriction** <br>
+
 **Role based Access Restriction**
 * Patients will only access their own records and messages.
 * Doctors will access the records and appointments of their assigned patients.
