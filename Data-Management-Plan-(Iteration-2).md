@@ -87,7 +87,7 @@ The Telemedicine Application will store and manage the following types of data: 
 
 ### ER Diagram
 
-![ER_Telemedice_Updated](https://github.com/user-attachments/assets/545fbfdf-7ec8-499a-a2e9-664c4d2f03e8)
+![ERTelemedicineupdated](https://github.com/user-attachments/assets/79031718-a08d-4180-b54b-cc3b7f26ae2d)
 
 <hr>
 
