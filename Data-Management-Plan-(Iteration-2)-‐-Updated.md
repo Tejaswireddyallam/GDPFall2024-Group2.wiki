@@ -52,6 +52,7 @@ The Telemedicine Application will store and manage the following types of data: 
 * MessageID (P.K)
 * DoctorID (F.K) (References User)
 * PatientID (F.K) (References User)
+* AdminID (F.K)
 * Content
 * Timestamp
 
