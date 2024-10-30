@@ -47,8 +47,87 @@ CREATE TABLE Appointments (
     Status VARCHAR(50),
     FOREIGN KEY (PatientID) REFERENCES Patients(PatientID),
     FOREIGN KEY (DoctorID) REFERENCES Doctors(DoctorID),
-    FOREIGN KEY (AdminID) REFERENCES Admin(AdminID)
+    FOREIGN KEY (AdminID) REFERENCES Administration(AdminID)
 );
+\\Creating Medical Records Table
+CREATE TABLE MedicalRecords (
+    RecordID INTEGER PRIMARY KEY,
+    PatientID INTEGER,
+    DoctorID INTEGER,
+    AdminID INTEGER,
+    ConsultationNotes TEXT,
+    UploadFilePath VARCHAR(255),
+    FOREIGN KEY (PatientID) REFERENCES Patients(PatientID),
+    FOREIGN KEY (DoctorID) REFERENCES Doctors(DoctorID),
+    FOREIGN KEY (AdminID) REFERENCES Administration(AdminID)
+);
+\\Creating Prescriptions Table
+CREATE TABLE Prescriptions (
+    PrescriptionID INTEGER PRIMARY KEY,
+    DoctorID INTEGER,
+    PatientID INTEGER,
+    AppointmentID INTEGER,
+    AdminID INTEGER,
+    MedicationDetails TEXT,
+    Date DATE,
+    Dosage VARCHAR(100),
+    FOREIGN KEY (PatientID) REFERENCES Patients(PatientID),
+    FOREIGN KEY (DoctorID) REFERENCES Doctors(DoctorID),
+    FOREIGN KEY (AppointmentID) REFERENCES Appointments(AppointmentID),
+    FOREIGN KEY (AdminID) REFERENCES Administration(AdminID)
+   );
+\\Creating Messages Table
+CREATE TABLE Messages (
+    MessageID INTEGER PRIMARY KEY,
+    DoctorID INTEGER,
+    PatientID INTEGER,
+    AdminID INTEGER,
+    Content TEXT,
+    Timestamp DATETIME,
+   FOREIGN KEY (PatientID) REFERENCES Patients(PatientID),
+    FOREIGN KEY (DoctorID) REFERENCES Doctors(DoctorID),
+    FOREIGN KEY (AdminID) REFERENCES Administration(AdminID)
+);
+\\Creating Notifications Table
+CREATE TABLE Notifications (
+    NotificationID INTEGER PRIMARY KEY,
+    PatientID INTEGER,
+    DoctorID INTEGER,
+    AdminID INTEGER,
+    Content TEXT,
+    FOREIGN KEY (PatientID) REFERENCES Patients(PatientID),
+    FOREIGN KEY (DoctorID) REFERENCES Doctors(DoctorID),
+    FOREIGN KEY (AdminID) REFERENCES Administration(AdminID)
+);
+\\Creating Pharmacy Table
+CREATE TABLE Pharmacy (
+    PharmacyID INTEGER PRIMARY KEY,
+    Name VARCHAR(100),
+    Location VARCHAR(255),
+    ContactInfo VARCHAR(100)
+);
+\\Creating Administration Table
+CREATE TABLE Administration (
+    AdminID INTEGER PRIMARY KEY,
+    Name VARCHAR(100),
+    ContactInfo VARCHAR(100)
+);
+\\Creating Activity Log Table
+CREATE TABLE ActivityLog (
+    LogID INTEGER PRIMARY KEY,
+    PatientID INTEGER,
+    DoctorID INTEGER,
+    AdminID INTEGER,
+    LogDatetime DATETIME,
+    Description TEXT,
+    Status VARCHAR(50),
+    FOREIGN KEY (PatientID) REFERENCES Patients(PatientID),
+    FOREIGN KEY (DoctorID) REFERENCES Doctors(DoctorID),
+    FOREIGN KEY (AdminID) REFERENCES Administration(AdminID)
+);
+```
+
+
 
 
 
