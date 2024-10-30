@@ -188,8 +188,31 @@ INSERT INTO ActivityLog (LogID, PatientID, DoctorID, AdminID, LogDatetime, Descr
 (2, 2, 2, 1, '2024-10-26 11:30:00', 'Checked prescription details', 'Pending'),
 (3, 3, 3, 1, '2024-10-27 13:45:00', 'Updated medical record', 'In Progress');
 ```
-
-
-
+**6. Instructions for Loading Test Data into MySQL Database**
+* Navigate to the Git Repository ``` https://github.com/Tejaswireddyallam/GDPFall2024-Group2 ```
+* From the Repo, navigate to the Files directory where you will find the SQL file named ```telemedicine_seed_data.sql``` and then download it.
+* Open MySQL Command Line or MySQL Workbench.
+* To use the MySQL Command Line:
+    * Start MySQL by entering your user details.
+    * Load the SQL dump file using the command ```source path/to/telemedicine_seed_data.sql;```
+    * Replace ```path/to/telemedicine_seed_data.sql``` with the actual path to your SQL file.
+* To use MySQL Workbench:
+    * Open MySQL Workbench and connect to your MySQL server.
+    * Go to ```File -> Open SQL Script...``` and select ```telemedicine_seed_data.sql``` file.
+    * Click Execute button to run the script.
+<br>
+**7. Verify Data**
+```
+SELECT * FROM Doctors;
+SELECT * FROM Patients;
+SELECT * FROM Appointments;
+SELECT * FROM MedicalRecords;
+SELECT * FROM Prescriptions;
+SELECT * FROM Messages;
+SELECT * FROM Notifications;
+SELECT * FROM Pharmacy;
+SELECT * FROM Administration;
+SELECT * FROM ActivityLog;
+```
 
 
