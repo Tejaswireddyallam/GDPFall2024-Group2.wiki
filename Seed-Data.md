@@ -201,7 +201,8 @@ INSERT INTO ActivityLog (LogID, PatientID, DoctorID, AdminID, LogDatetime, Descr
     * Go to ```File -> Open SQL Script...``` and select ```telemedicine_seed_data.sql``` file.
     * Click Execute button to run the script.
 <br>
-**7. Verify Data**
+
+**7. Verify Data** <br>
 ```
 SELECT * FROM Doctors;
 SELECT * FROM Patients;
