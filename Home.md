@@ -5,7 +5,7 @@ This will have the documentation related to Telemedicine Application.The below a
  * [Investigation: Requirements Engineering-Modify](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Investigation:-Requirements-Engineering%E2%80%90Modify)
  * Problem Statement
       * [Problem Statement( Draft 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Problem-Statement(Draft-1))
-      * [Problem Statement( Draft 2)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Problem-Statement(Draft-2))
+      * [Problem Statement( Draft 2)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Problem-Statement-(Draft-2))
  * [Project Charter (Iteration-1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1))
  * Client Meeting Minutes
       * [Client Meeting Minutes 1](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-I)
