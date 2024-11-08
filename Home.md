@@ -19,7 +19,7 @@ This will have the documentation related to Telemedicine Application.The below a
      * [Use Cases (Iteration 2)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Use-Cases-(Iteration-2))
  * List of Proposed Prototypes
      * [List of Proposed Prototypes Iteration 1](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/List-of-Proposed-Prototypes)
-     *[List of Proposed Prototypes Iteration 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/List-of-Proposed-Prototypes-Iteration-2)
+     * [List of Proposed Prototypes Iteration 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/List-of-Proposed-Prototypes-Iteration-2)
  * Non-Functional Requirements
      * [Non‐functional Requirements List (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1))
      * [Non-functional Requirements List (Iteration 2)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-2))
