@@ -75,3 +75,11 @@
 * Access to a help center with FAQs, support articles, and contact options for customer support.
 * A logout button allows users to securely exit their account.
 
+### Prototype 9:   Pharmacy Directory<br>
+**Description :**  The Pharmacy Directory provides users with a centralized list of nearby or affiliated pharmacies within the telemedicine application. This feature is designed by enabling users to easily find and connect with pharmacies based on their location and service options. <br>
+**Features :** <br>
+* Patients can search for pharmacies by name, location, or proximity to their address.
+* Each pharmacy listing provides essential details such as name, contact information, address, and operating hours.
+* Users can see specific services offered by each pharmacy, including prescription delivery, refill options, and any other telemedicine-compatible services.
+
+
