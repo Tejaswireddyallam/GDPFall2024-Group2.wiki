@@ -2,7 +2,7 @@
 
 This will have the documentation related to Telemedicine Application.The below are links to individual Items.<br>
  * [About the Developers](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/About-the-Developers)
- * [https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Software-requirements-specification-(SRS)](Software requirements specification (SRS))
+ * [Software requirements specification (SRS)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Software-requirements-specification-(SRS))
  * [Investigation: Requirements Engineering-Modify](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Investigation:-Requirements-Engineering%E2%80%90Modify)
  * Problem Statement
       * [Problem Statement( Draft 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Problem-Statement(Draft-1))
