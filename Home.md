@@ -15,6 +15,7 @@ This will have the documentation related to Telemedicine Application.The below a
       * [Functional Requirements List (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1))
      * [Functional Requirements List (Iteration 1) ‐ Updated](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-1)-%E2%80%90-Updated)
      * [Functional Requirements List (Iteration 2)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-(Iteration-2))
+     * [Functional Requirements List - Final](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-%E2%80%90-Final)
  * Use Cases
      * [Use Cases (Iteration 1)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Use-Cases-(Iteration-1))
      * [Use Cases (Iteration 2)](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Use-Cases-(Iteration-2))
