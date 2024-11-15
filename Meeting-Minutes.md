@@ -1,0 +1,2 @@
+### [Client Meeting Minutes I](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-I)
+### [Client Meeting Minutes II](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-II)
