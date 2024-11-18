@@ -14,7 +14,7 @@
 * The system MUST allow patients to receive confirmation and reminders.
 * The system MUST allow patients and doctors to view past and upcoming appointments.
 * The system MUST have real-time video and audio communication between patient and doctor.
-* The system MUST allow doctors to generate and send digital prescriptions.
+* The system MUST allow doctors to send prescriptions.
 * The system MUST allow users to view and download prescriptions/reports and upload reports/prescriptions.
 * The system MUST show list of pharmacies.
 * The system MUST store medical records securely and allow users to access them as needed.
