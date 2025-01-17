@@ -31,4 +31,4 @@ This will have the documentation related to Telemedicine Application.The below a
      * [Data Management Plan (Iteration 2) ‐ Updated](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Data-Management-Plan-(Iteration-2)-%E2%80%90-Updated)
  * [Seed Data](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Seed-Data)
  * Iteration Plan
-     * [Iteration Plan: week 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Iteration-Plan:-Week-2)
+     * [Iteration Plan: Week 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Iteration-Plan:-Week-2)
