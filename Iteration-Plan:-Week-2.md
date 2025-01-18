@@ -16,7 +16,7 @@
 | S.no | Student | Task | Verification |
 |----------|----------|----------|----------|
 |1| Keerthi Kamidi | Implement user registration, including secondary authentication and database integration.|Test the user registration process end-to-end, including secondary authentication. |
-|2| Tejaswi Allam |Fix errors from Iteration 1 and and updation of doctors profile|Review the corrected errors to confirm they are resolved and test doctors profile by creating some testcases for editing|
+|2| Tejaswi Allam |Fix errors from Iteration 1 and updation of doctors profile|Review the corrected errors to confirm they are resolved and test doctors profile by creating some testcases for editing|
 |3| Nikitha Sri Garapati |Complete MySQL database setup along with integration| Run queries to verify data insertion, updates, and retrieval, ensuring proper integration with the application.|
 |4| Asha Noorbasha |Enhance the registration screen UI and placeholders for login and profile pages|Inspect the UI for the registration screen, login, and profile placeholders to ensure they meet design requirements|
 |5| Tirumala Arikatla |Develop and test the UI for patients to update personal details, including secondary authentication. |Test the patient personal detail update UI for functionality and usability.|
