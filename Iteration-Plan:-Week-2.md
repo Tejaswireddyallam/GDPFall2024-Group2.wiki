@@ -2,9 +2,9 @@
 
 | Incompleted Tasks | Reason for Incompletion|
 |----------|----------|
-|Backend integration and secondary authentication and tested to ensure secure registration.| Row 1    |
-|Integration with MySQL database is not done.   | Row 2    |
-|Placeholder screens for login and profile setup. | Row 3  |
+|Backend integration and secondary authentication and tested to ensure secure registration.| Delays due to prioritizing frontend registration functionality.   |
+|Integration with MySQL database is not done.   | Encountered challenges in schema optimization and relationships.    |
+|Placeholder screens for login and profile setup. | Focus was on creating the foundational Android project structure.  |
 
 #### 2. Which tasks from the previous iteration plan will you move to this current plan? ####
 
