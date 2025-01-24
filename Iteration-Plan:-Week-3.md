@@ -8,7 +8,7 @@
 
 * Issues related to confirmation messages while signup and login.
 * Integration with MySQL database needs to be completed.
-* Fix Errors from Iteration twq
+* Fix Errors from Iteration two
 
 ### 3. An assignment of tasks to each group member ###
 | S.no | Student | Task | Verification |
