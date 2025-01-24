@@ -33,8 +33,8 @@ The below are answers given for above questions in order.<br>
  * We decided to show our Tables and SQL Database setup.
  * We decided to show our main starting page.
  * We decided to show how user can register using signup page.
- * We decided to show secondary authentication and login page.<
- * Showcase Doctors Profile and Patients Profilebr>
+ * We decided to show secondary authentication and login page.
+ * Showcase Doctors Profile and Patients Profile<br>
 
 
 **6. When is the next meeting (no more than two weeks away)<br>**
