@@ -13,11 +13,11 @@
 ### 3. An assignment of tasks to each group member ###
 | S.no | Student | Task | Verification |
 |----------|----------|----------|----------|
-|1| Keerthi Kamidi | Implement user registration along with complete database integration.||
-|2| Tejaswi Allam |Fix errors from Iteration 2 and Enhance signup and login pages||
-|3| Nikitha Sri Garapati |Create Backend Tables for Appointment Scheduling| |
-|4| Asha Noorbasha |Design UI/UX for Appointment Scheduling Tile||
-|5| Tirumala Arikatla |Design Search Doctors page for Appointment Scheduling||
+|1| Keerthi Kamidi | Implement user registration along with complete database integration.|Ensure user registration works seamlessly with the database, including validation and error handling.|
+|2| Tejaswi Allam |Fix errors from Iteration 2 and Enhance signup and login pages|Verify all previous errors are resolved, and the signup/login pages are fully functional and user-friendly.|
+|3| Nikitha Sri Garapati |Create Backend Tables for Appointment Scheduling|Confirm that the backend tables are properly created.|
+|4| Asha Noorbasha |Design UI/UX for Appointment Scheduling Tile|Validate the tile's UI/UX design is visually appealing.|
+|5| Tirumala Arikatla |Design Search Doctors page for Appointment Scheduling|Ensure the page is functional, user-friendly, and provides accurate search results.|
 
 ### 4. A concrete plan for demonstrating that every task has been completed. ###
 *  **Task Verification** :  Verify by demonstrating fully functional login and registration pages
