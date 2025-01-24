@@ -22,7 +22,7 @@
 ### 4. A concrete plan for demonstrating that every task has been completed. ###
 *  **Task Verification** :  Verify by demonstrating fully functional login and registration pages
 *  Team members will showcase their completed tasks
-*  Validate the setup by querying the database to check for accurate storage of user data.
+*  Validate Appointment Scheduling Front End Part(Tiles)
 
 
 
