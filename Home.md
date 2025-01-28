@@ -38,3 +38,4 @@ This will have the documentation related to Telemedicine Application.The below a
      * [Iteration Plan: Week 4](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Iteration-Plan:-Week-4)
  * Client Meeting Minutes
       * [Client Meeting Minutes 1](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-I(GDP%E2%80%902))
+      * [Client Meeting Minutes 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-II(GDP%E2%80%902))
