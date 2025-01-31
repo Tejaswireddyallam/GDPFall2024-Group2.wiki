@@ -16,7 +16,7 @@
 |2| Keerthi Kamidi | Assist Teammate in Doctors Tile design,in Appointments Booking and Test whether Doctor Tile is populating doctors or not.|Assisted in Doctors Tile design.Helped in Appointment Booking process.Verified that Doctor Tile is populating doctors correctly.|
 |3| Nikitha Sri Garapati |Check complete setup of Appointment Tables with some sample data|Appointment Tables setup verified.Sample data inserted and checked for consistency.|
 |4| Asha Noorbasha |Design Complete UI/UX for Appointment Scheduling Tile|UI/UX for Appointment Scheduling Tile designed.Verified smooth navigation and usability.|
-|5| Tirumala Arikatla |Test Appiontment Table in backend,Test Whether Appointment Scheduling Tile is created or not  and check appointments are populating or not|Backend Appointment Table tested successfully.Appointment Scheduling Tile creation verified.Appointments are correctly populating.|
+|5| Tirumala Arikatla |Test Appointment Table in backend,Test Whether Appointment Scheduling Tile is created or not  and check appointments are populating or not|Backend Appointment Table tested successfully.Appointment Scheduling Tile creation verified.Appointments are correctly populating.|
 
 ### 4. A concrete plan for demonstrating that every task has been completed. ###
 *  **Task Verification** :  Verify by demonstrating Appointments and Doctors Tile.
