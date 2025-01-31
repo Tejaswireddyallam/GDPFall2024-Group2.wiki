@@ -14,8 +14,8 @@ This page will have the Client Meeting Minutes 2 happened on 29/01/2025<br>
 * We showcased our node JS (backend code) for user signup and registration<br>
 
 **3. Specific questions asked (and who asked them)**<br>
-**Client :** Asked about how signup data is integrated in the backend and how login data is populating in main screen<br>
 **Client :** Asked about errors and their solutions from Iteration 1 and 2<br>
+**Client :** Asked about how signup data is integrated in the backend and how login data is populating in main screen<br>
 **Client :** Asked about UI/UX designs and which tools are used for their design<br>
 **Client :** Asked about details of database tables and fields from Patient and Doctor Tables<br>
 **Team members:** Asked about review of our UI/UX design<br>
