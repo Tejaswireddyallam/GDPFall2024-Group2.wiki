@@ -13,10 +13,10 @@
 | S.no | Student | Task | Verification |
 |----------|----------|----------|----------|
 |1| Tejaswi Allam |Fix Issues related to Gender and Age fields in Doctors Profile and Try to make doctors accept and reject appointments|Verify Gender and Age field issues.Verify.Verify that doctors can cancel and reject appointments.|
-|2| Keerthi Kamidi | Assist Teammate in Doctors profile for appointments design.||
+|2| Keerthi Kamidi | Assist Teammate in Doctors profile for appointments design.|Verify that the appointments design aligns with the UI/UX requirements and integrates well with the system.|
 |3| Nikitha Sri Garapati |Update backend Appointment table with all fields related to Appointment scheduling.|Appointment Tables setup to be verified.Sample data inserted and checked for consistency.|
-|4| Asha Noorbasha |Design Complete UI/UX for Doctors profile to accept and reject appointments||
-|5| Tirumala Arikatla |Test whether patient can smoothly schedule appointments and test from doctors profile whether doctor can cancel and reject appointments||
+|4| Asha Noorbasha |Design Complete UI/UX for Doctors profile to accept and reject appointments|Verify UI/UX consistency. Ensure all elements are functional and user-friendly.|
+|5| Tirumala Arikatla |Test whether patient can smoothly schedule appointments and test from doctors profile whether doctor can cancel and reject appointments|Verify patient scheduling flow. Ensure doctors can cancel and reject appointments smoothly without system errors.|
 
 ### 4. A concrete plan for demonstrating that every task has been completed. ###
 *  **Task Verification** :  Verify by Appointments scheduling from Patients profile and Appointment cancel and accept from Doctors profile.
