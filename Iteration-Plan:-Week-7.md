@@ -12,11 +12,11 @@
 ### 3. An assignment of tasks to each group member ###
 | S.no | Student | Task | Verification |
 |----------|----------|----------|----------|
-|1| Tejaswi Allam |Fix Errors with appointment scheduling actions and configure confirmation messages||
-|2| Keerthi Kamidi | Assist Teammate in coding part for developing Confirmation messages||
-|3| Nikitha Sri Garapati |To create backend table for Messages in database and related fields|Verify that the appointment table includes all necessary columns and ensure accurate pharmacy listings|
-|4| Asha Noorbasha |To configure UI/UX of inside view of appointment tile||
-|5| Tirumala Arikatla |Continue Testing functionality related to creation of Pharmacy tile and appointments||
+|1| Tejaswi Allam |Fix Errors with appointment scheduling actions and configure confirmation messages|Ensure appointment scheduling actions work correctly and confirmation messages display properly|
+|2| Keerthi Kamidi | Assist Teammate in coding part for developing Confirmation messages|Validate that confirmation messages function as intended and integrate correctly|
+|3| Nikitha Sri Garapati |To create backend table for Notification in database and related fields|Verify that notification table includes all necessary columns|
+|4| Asha Noorbasha |To configure UI/UX of inside view of appointment tile|Check that UI/UX elements are correctly displayed and function smoothly within the appointment tile|
+|5| Tirumala Arikatla |Continue Testing functionality related to creation of Pharmacy tile and appointments|Verify that the pharmacy tile and appointment creation process work without issues and align with requirements|
 
 ### 4. A concrete plan for demonstrating that every task has been completed. ###
 *  **Task Verification** :  Verify by smooth flow of creation of appointment scheduling, cancellation.
