@@ -14,7 +14,7 @@
 |----------|----------|----------|----------|
 |1| Tejaswi Allam |Complete implementing confirmation messages for appointment cancellation and rescheduling and implement reminder notifications||
 |2| Keerthi Kamidi | List down some pharmacies to add in the list of pharmacies tile||
-|3| Nikitha Sri Garapati |To setup MySQL tables for medical records |Verify that notification table includes all necessary columns|
+|3| Nikitha Sri Garapati |To setup MySQL tables for medical records ||
 |4| Asha Noorbasha |To configure UI/UX for Pharmacies tile||
 |5| Tirumala Arikatla |Continue Testing functionality related to reschedule and cancel appointments||
 
