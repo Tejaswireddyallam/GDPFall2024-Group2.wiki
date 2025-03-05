@@ -99,12 +99,64 @@ Functional requirements grouped into related features
 * Black Box Testing
 #
 ### Test Deliverables
+**1. User Registration and User Login**
+
 | Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
 |------------|---------------------------------------------|----------------|--------------------|-----------|
 | FR 1.1     |Test the signup functionality for patient with valid data   | Unit|   Tejaswi Allam |           |
-| FR 1.1     |Test the signup functionality for doctor with valid data    | Unit|                 |           |
-| FR 1.2     |Test the signup functionality without valid data            | Unit|                 |           |
-| FR 1.2     |Test Verification email upon signup                         | UI  |                 |           |
+| FR 1.2     |Test the signup functionality for doctor with valid data    | Unit|                 |           |
+| FR 1.3    |Test the signup functionality without valid data             | Unit|                 |           |
+| FR 1.4     |Test Verification email upon signup                         | UI  |                 |           |
+
+**2. Professional Dashboard (Main Home Page)**
+
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 2.1     |  | Unit|Tirumala Arikatla |           |
+| FR 2.2     |   | Unit|                  |           |
+
+**3. Doctor Search and Appointment Booking**
+
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 3.1    |   | Unit|  Nikitha Sri Garapati |           |
+| FR 3.2    |   | Unit|                       |           |
+| FR 3.3    |           | Unit|                       |           |
+| FR 3.4    |                         | UI  |                       |           |
+
+**4. Confirmation Emails and Reminders**
+
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 4.1    |                                                 | Unit|  Keerthi Kamidi |           |
+| FR 4.2    |                                                 | Unit|                 |           |
+| FR 4.3    |                                                 | Unit|                 |           |
+| FR 4.4    |                                                 | UI  |                 |           |
+
+**5. Medical Records Storage and Prescription Management**
+
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 5.1    |                                                 | Unit|  Asha Noorbasha |           |
+| FR 5.2    |                                                 | Unit|                 |           |
+| FR 5.3    |                                                 | Unit|                 |           |
+| FR 5.4    |                                                 | UI  |                 |           |
+
+**6. Real-Time Video and Audio Consultation**
+
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 6.1    |                                                 | Unit|  Tirumala Arikatla |           |
+| FR 6.2    |                                                 | Unit|                 |           |
+
+**7. Settings Icon and Pharmacy Directory**
+
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 7.1    |                                                 | Unit|  Tejaswi Allam |           |
+| FR 7.2    |                                                 | Unit|                 |           |
+| FR 7.3    |                                                 | Unit|                 |           |
+| FR 7.4    |                                                 | UI  |                 |           |
 
 
 
