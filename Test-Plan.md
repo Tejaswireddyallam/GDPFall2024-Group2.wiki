@@ -29,16 +29,42 @@ Functional requirements grouped into related features
  * Users can select whether they are logging in as a patient or a doctor.
 
  **2. Professional Dashboard (Main Home Page)**
-* View Search Doctors Tile
-* View Pharmacy Tile
-* View Appointments Tile
-* View Medical Records Tile
-* View Settings and Home Icon 
-* View Video call and Chat Icon
+* View Search Doctors Tile.
+* View Pharmacy Tile.
+* View Appointments Tile.
+* View Medical Records Tile.
+* View Settings and Home Icon.
+* View Video call and Chat Icon.
 
-**3.Doctor Search and Appointment Booking**
+**3. Doctor Search and Appointment Booking**
+* Patients can search for doctors based on criteria like name, specialization.
+* Patients can browse doctors, view available time slots, and schedule appointments.
+* Patients and Doctors have options to cancel or reschedule appointments.
+* Doctors have option to accept appointments.
+* Doctors manage their schedule through a calendar interface.
 
+**4. Confirmation Emails and Reminders**
+* Email will be sent to doctor when patient requests appointment.
+* Email will be sent to patient when doctor accepts appointment.
+* Email will be sent to patient when doctor cancels appointment/Vice versa.
+* Email will be sent to patient when doctor Reschedules appointment/Vice versa.
+* Reminder Email will be sent to patient and doctor before 24 hrs of appointment.
 
+**5. Medical Records Storage and Prescription Management**
+* Patients can upload previous prescriptions or external reports received from other doctors.
+* Patients can view past and recent prescriptions in their account.
+* Doctors can upload prescriptions.
+* Stores a comprehensive collection of medical data, including lab reports, diagnostic images.
+* Patients can access to medical records for medical records Tile.
+
+**6. Real-Time Video and Audio Consultation**
+* For both patients and doctors Start button is enabled at the particular time of appointment.
+* Once start button is clicked there should be a secure connection between doctor and patient.
+
+**7.Settings Icon and Pharmacy Directory**
+* Patients and Doctors can update their profile.
+* A logout button allows users to securely exit their account.
+* Patients/Doctors can view list of pharmacies.
 
 
 
