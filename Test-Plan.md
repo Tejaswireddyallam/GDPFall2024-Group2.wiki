@@ -13,8 +13,9 @@ Through structured testing, we aim to identify and resolve any issues before dep
 **Constraints:** Due to resource and time constraints, we are currently unable to complete non-functional requirements testing, such as performance testing.
 #
 ### References
-**Functional Requirements:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-%E2%80%90-Final  \
-**Non Functional Requirements:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-2)
+**Project Charter:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1) \
+**Functional Requirements:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-%E2%80%90-Final 
+
 #
 ### Features to be tested
 Functional requirements grouped into related features
