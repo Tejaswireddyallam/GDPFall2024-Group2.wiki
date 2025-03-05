@@ -13,7 +13,8 @@ Through structured testing, we aim to identify and resolve any issues before dep
 **Constraints:** Due to resource and time constraints, we are currently unable to complete non-functional requirements testing, such as performance testing.
 #
 ### References
-**Project Charter:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1) \
+**Project Charter:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Project-Charter-(Iteration-1)
+
 **Functional Requirements:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Functional-Requirements-List-%E2%80%90-Final 
 
 #
@@ -96,6 +97,14 @@ Functional requirements grouped into related features
 * Unit Testing
 * Testing Android UI interactions(UI Testing)
 * Black Box Testing
+#
+### Test Deliverables
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
+|------------|---------------------------------------------|----------------|--------------------|-----------|
+| FR 1.1     |Test the signup functionality for patient with valid data   | Unit|   Tejaswi Allam |           |
+| FR 1.1     |Test the signup functionality for doctor with valid data    | Unit|                 |           |
+| FR 1.2     |Test the signup functionality without valid data            | Unit|                 |           |
+| FR 1.2     |Test Verification email upon signup                         | UI  |                 |           |
 
 
 
