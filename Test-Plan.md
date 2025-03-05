@@ -1,7 +1,7 @@
 ## Telemedicine Application
 ### Introduction
 **Purpose:** This test document outlines the testing strategy, test cases, and validation procedures for the Telemedicine Application, ensuring its functionality, performance, and reliability. Our application, built using Android Studio for the frontend, Node.js for the backend, and MySQL on TiDB Cloud for data management, facilitates seamless virtual healthcare services.\
-**Summary:** The primary objective of this document is to verify that the application meets its functional requirements.\
+**Summary:** The primary objective of this document is to verify that the application meets its functional requirements.
 * Validate user registration and login functionalities for both Patients and Doctors.
 * Ensure the Doctors search and filter work properly.
 * Validate appointment scheduling.
@@ -18,8 +18,14 @@ Through structured testing, we aim to identify and resolve any issues before dep
 #
 ### Features to be tested
 Functional requirements grouped into related features\
+
   **1. User Registration and User Login**
  * Allows new users to create an account in the telemedicine application.
- * Users a choice to register as either a patient or a doctor.
+ * Offers users a choice to register as either a patient or a doctor.
+ * Depending on the selection, the form fields are dynamically Populated.
+ * Users are prompted to create a secure password.
+ * Login requires registered credentials: email and password.
+ * Users can select whether they are logging in as a patient or a doctor.
+
 
         
