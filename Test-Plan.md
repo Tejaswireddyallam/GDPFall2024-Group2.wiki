@@ -72,7 +72,14 @@ Functional requirements grouped into related features
 | 1    | Integration with Third-Party Systems| As third-party integrations are absent, these tests may not be needed.|
 | 2    | Scalability Testing| If the application is in the early stages and not expected to have many concurrent users, not need of Scalability testing|
 | 3    | Performance Testing |If application is fully developed and there are less users accessing applictaion this testing is not required.|
+#
+### Approach
+**Required Tools**
+* MySQL Workbench for database validation.
+* JUnit for unit testing.
+* Espresso for testing Android UI interactions directly within the app.
 
+**Test Methods**
 
 
 
