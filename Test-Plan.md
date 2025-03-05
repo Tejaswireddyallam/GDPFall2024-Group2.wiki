@@ -61,10 +61,18 @@ Functional requirements grouped into related features
 * For both patients and doctors Start button is enabled at the particular time of appointment.
 * Once start button is clicked there should be a secure connection between doctor and patient.
 
-**7.Settings Icon and Pharmacy Directory**
+**7. Settings Icon and Pharmacy Directory**
 * Patients and Doctors can update their profile.
 * A logout button allows users to securely exit their account.
 * Patients/Doctors can view list of pharmacies.
+#
+### Features not to be tested
+| S.no | Feature| Reason for not Testing|
+|------|------------------------|------------------------------------------------------------------|
+| 1    | Integration with Third-Party Systems| As third-party integrations are absent, these tests may not be needed.|
+| 2    | Scalability Testing| If the application is in the early stages and not expected to have many concurrent users, not need of Scalability testing|
+| 3    | Performance Testing |If application is fully developed and there are less users accessing applictaion this testing is not required.|
+
 
 
 
