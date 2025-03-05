@@ -17,15 +17,30 @@ Through structured testing, we aim to identify and resolve any issues before dep
 **Non Functional Requirements:** https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-2)
 #
 ### Features to be tested
-Functional requirements grouped into related features\
+Functional requirements grouped into related features
 
-  **1. User Registration and User Login**
+ **1. User Registration and User Login**
  * Allows new users to create an account in the telemedicine application.
  * Offers users a choice to register as either a patient or a doctor.
  * Depending on the selection, the form fields are dynamically Populated.
+ * After successful registration verification email will be sent to registered email.
  * Users are prompted to create a secure password.
  * Login requires registered credentials: email and password.
  * Users can select whether they are logging in as a patient or a doctor.
+
+ **2. Professional Dashboard (Main Home Page)**
+* View Search Doctors Tile
+* View Pharmacy Tile
+* View Appointments Tile
+* View Medical Records Tile
+* View Settings and Home Icon 
+* View Video call and Chat Icon
+
+**3.Doctor Search and Appointment Booking**
+
+
+
+
 
 
         
