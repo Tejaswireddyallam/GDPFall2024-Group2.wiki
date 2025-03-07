@@ -101,12 +101,12 @@ Functional requirements grouped into related features
 ### Test Deliverables
 **1. User Registration and User Login**
 
-| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
-|------------|---------------------------------------------|----------------|--------------------|-----------|
-| FR 1.1     |Test the signup functionality for patient with valid data   | Unit|   Tejaswi Allam |           |
-| FR 1.2     |Test the signup functionality for doctor with valid data    | Unit|                 |           |
-| FR 1.3    |Test the signup functionality without valid data             | Unit|                 |           |
-| FR 1.4     |Test Verification email upon signup                         | UI  |                 |           |
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |Test Case Sheet|
+|------------|---------------------------------------------|----------------|--------------------|-----------|---------------------|
+| FR 1.1     |Test the signup functionality for patient with valid data   | Unit|   Tejaswi Allam |           |[Functional Test Case-4.xls](https://github.com/user-attachments/files/19129811/Functional.Test.Case-4.xls)|
+| FR 1.2     |Test the signup functionality for doctor with valid data    | Unit|                 |           ||
+| FR 1.3    |Test the signup functionality without valid data             | Unit|                 |           ||
+| FR 1.4     |Test Verification email upon signup                         | UI  |                 |           ||
 
 **2. Professional Dashboard (Main Home Page)**
 
