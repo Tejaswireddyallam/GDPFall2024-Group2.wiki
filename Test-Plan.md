@@ -103,13 +103,13 @@ Functional requirements grouped into related features
 
 | Requirement | Test Case Description                                      | Test Type | Person Responsible | Completed | Test Case Sheet |
 |------------|------------------------------------------------------------|-----------|--------------------|-----------|---------------------|
-| FR 1.1     | Test the signup functionality for patient with valid data   | Unit      | Tejaswi Allam      |           | [Functional Test Case-4.xls](https://github.com/user-attachments/files/19129811/Functional.Test.Case-4.xls) |
-| FR 1.2     | Test the signup functionality for doctor with valid data    | Unit      | Tejaswi Allam      |           |  |
-| FR 1.3     | Test the signup functionality without valid data            | Unit      | Tejaswi Allam      |           |  |
-| FR 1.4     | Test Verification email upon signup                         | Unit      | Tejaswi Allam      |           |  |
-| FR 1.5     | Test Login functionality using patient credentials          | Unit      | Tejaswi Allam      |           |  |
-| FR 1.6     | Test Login functionality using doctor credentials           | Unit      | Tejaswi Allam      |           |  |
-| FR 1.7     | Test the login functionality for doctor with invalid data   | Unit      | Tejaswi Allam      |           |  |
+| FR 1.1     | Test the signup functionality for patient with valid data   | Unit      | Tejaswi Allam      |March 7th 2025  | [Functional Test Case-4.xls](https://github.com/user-attachments/files/19129811/Functional.Test.Case-4.xls) |
+| FR 1.2     | Test the signup functionality for doctor with valid data    | Unit      | Tejaswi Allam      |March 7th 2025|  |
+| FR 1.3     | Test the signup functionality without valid data            | Unit      | Tejaswi Allam      |March 9th 2025 |  |
+| FR 1.4     | Test Verification email upon signup                         | Unit      | Tejaswi Allam      |March 9th 2025 |  |
+| FR 1.5     | Test Login functionality using patient credentials          | Unit      | Tejaswi Allam      |March 14th 2025 |  |
+| FR 1.6     | Test Login functionality using doctor credentials           | Unit      | Tejaswi Allam      |March 14th 2025  |  |
+| FR 1.7     | Test the login functionality for doctor with invalid data   | Unit      | Tejaswi Allam      | March 14th 2025 |  |
 
 
 **2. Professional Dashboard (Main Home Page)**
@@ -160,12 +160,12 @@ Functional requirements grouped into related features
 
 **7. Settings Icon and Pharmacy Directory**
 
-| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |
-|------------|---------------------------------------------------|-----------|--------------------|-----------|
-| FR 7.1     | Test Update profile functionality for patients    | Unit      | Tejaswi Allam      |           |
-| FR 7.2     | Test Update profile functionality for doctors     | Unit      | Tejaswi Allam      |           |
-| FR 7.3     | Test Logout Functionality                        | Unit      | Tejaswi Allam      |           |
-| FR 7.4     | Test List of pharmacies from patient profile     | Unit      | Tejaswi Allam      |           |
+| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |Test Case Sheet |
+|------------|---------------------------------------------------|-----------|--------------------|-----------|----------------------|
+| FR 7.1     | Test Update profile functionality for patients    | Unit      | Tejaswi Allam      |March 14th 2025  ||
+| FR 7.2     | Test Update profile functionality for doctors     | Unit      | Tejaswi Allam      |March 14th 2025 ||
+| FR 7.3     | Test Logout Functionality                        | Unit      | Tejaswi Allam      |March 31st 2025 ||
+| FR 7.4     | Test List of pharmacies from patient profile     | Unit      | Tejaswi Allam      |March 31st 2025 ||
 
 
 
