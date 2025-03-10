@@ -107,6 +107,8 @@ Functional requirements grouped into related features
 | FR 1.2     |Test the signup functionality for doctor with valid data    | Unit|                 |           ||
 | FR 1.3    |Test the signup functionality without valid data             | Unit|                 |           ||
 | FR 1.4     |Test Verification email upon signup                         | UI  |                 |           ||
+| FR 1.5  |Test Login functionality using patient credentials|Unit|                 |           ||
+| FR 1.6  |Test Login functionality using doctor credentials|Unit|                 |           ||
 
 **2. Professional Dashboard (Main Home Page)**
 
