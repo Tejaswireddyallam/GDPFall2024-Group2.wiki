@@ -132,13 +132,14 @@ Functional requirements grouped into related features
 
 **4. Confirmation Emails and Reminders**
 
-| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
-|------------|---------------------------------------------|----------------|--------------------|-----------|
-| FR 4.1    | To verify that an email is sent to the doctor when a patient requests an appointment. | Unit|  Keerthi Kamidi |           |
-| FR 4.2    |Verify that an email is sent to the patient when a doctor accepts the appointment request.| Unit|                 |           |
-| FR 4.3    | Verify that an email is sent to the patient when the doctor cancels an appointment| Unit|                 |           |
-| FR 4.4    |Verify that an email is sent to the patient when the doctor reschedules an appointment  | UI  |                 |           |
-| FR 4.5    |Verify that a reminder email is sent to both the patient and doctor 24 hours before the appointment  | UI  |                 |           |
+| Requirement | Test Case Description                                                      | Test Type | Person Responsible | Completed    | Test Case Sheet |
+|-------------|----------------------------------------------------------------------------|-----------|--------------------|--------------|-----------------|
+| FR 4.1      | To verify that an email is sent to the doctor when a patient requests an appointment. | Unit      | Keerthi Kamidi     | March 7th 2025 |                 |
+| FR 4.2      | Verify that an email is sent to the patient when a doctor accepts the appointment request. | Unit      | Keerthi Kamidi     | March 7th 2025 |                 |
+| FR 4.3      | Verify that an email is sent to the patient when the doctor cancels an appointment. | Unit      | Keerthi Kamidi     | March 16th 2025 |                 |
+| FR 4.4      | Verify that an email is sent to the patient when the doctor reschedules an appointment. | Unit      | Keerthi Kamidi     | March 16th 2025 |                 |
+| FR 4.5      | Verify that a reminder email is sent to both the patient and doctor 24 hours before the appointment. | Unit      | Keerthi Kamidi     | March 16th 2025 |                 |
+
 
 **5. Medical Records Storage and Prescription Management**
 
