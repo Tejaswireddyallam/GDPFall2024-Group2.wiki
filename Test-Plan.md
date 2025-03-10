@@ -1,4 +1,5 @@
 ## Telemedicine Application
+## Last updated: 03/10/2025
 ### Introduction
 **Purpose:** This test document outlines the testing strategy, test cases, and validation procedures for the Telemedicine Application, ensuring its functionality, performance, and reliability. Our application, built using Android Studio for the frontend, Node.js for the backend, and MySQL on TiDB Cloud for data management, facilitates seamless virtual healthcare services.\
 **Summary:** The primary objective of this document is to verify that the application meets its functional requirements.
