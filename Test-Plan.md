@@ -143,12 +143,13 @@ Functional requirements grouped into related features
 
 **5. Medical Records Storage and Prescription Management**
 
-| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
-|------------|---------------------------------------------|----------------|--------------------|-----------|
-| FR 5.1    |                                                 | Unit|  Asha Noorbasha |           |
-| FR 5.2    |                                                 | Unit|                 |           |
-| FR 5.3    |                                                 | Unit|                 |           |
-| FR 5.4    |                                                 | UI  |                 |           |
+| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |Test Case Sheet |
+|------------|---------------------------------------------|----------------|--------------------|-----------|-----------------|
+| FR 5.1    |Test Upload medical reports and prescriptions from Patient Profile| Unit|  Asha Noorbasha |March 30th 2025 ||
+| FR 5.2    |Verify that patients can view their past and recent prescriptions. | Unit|  Asha Noorbasha |March 30th 2025 ||
+| FR 5.3    |Verify that doctors can upload prescriptions for patients.  | Unit|  Asha Noorbasha |March 30th 2025 ||
+| FR 5.4    | Verify that the system stores medical data including lab reports and diagnostic images.| Unit|  Asha Noorbasha |March 30th 2025 ||
+| FR 5.5    | Verify that patients can access their medical records using the medical records.| Unit|  Asha Noorbasha |March 30th 2025 ||
 
 **6. Real-Time Video and Audio Consultation**
 
