@@ -114,10 +114,11 @@ Functional requirements grouped into related features
 
 **2. Professional Dashboard (Main Home Page)**
 
-| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
-|------------|---------------------------------------------|----------------|--------------------|-----------|
-| FR 2.1     |  | Unit|Tirumala Arikatla |           |
-| FR 2.2     |   | Unit|                  |           |
+| Requirement | Test Case Description                         | Test Type | Person Responsible  | Completed | Test Case Sheet |
+|------------|---------------------------------------------|-----------|--------------------|-----------|----------------|
+| FR 2.1     | Test main home page functionality for doctor  | Unit      | Tirumala Arikatla  |  March 31st 2025  |              |
+| FR 2.2     | Test main home page functionality for patient | Unit      | Tirumala Arikatla  |  March 31st 2025  |              |
+
 
 **3. Doctor Search and Appointment Booking**
 
@@ -149,10 +150,11 @@ Functional requirements grouped into related features
 
 **6. Real-Time Video and Audio Consultation**
 
-| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
-|------------|---------------------------------------------|----------------|--------------------|-----------|
-| FR 6.1    |                                                 | Unit|  Tirumala Arikatla |           |
-| FR 6.2    |                                                 | Unit|                 |           |
+| Requirement | Test Case Description                                      | Test Type | Person Responsible  | Completed      | Test Case Sheet |
+|------------|------------------------------------------------------------|-----------|--------------------|---------------|----------------|
+| FR 6.1     | Test real-time audio and video consultation for patient    | Unit      | Tirumala Arikatla  | April 6th 2025 |                |
+| FR 6.2     | Test real-time audio and video consultation for doctor     | Unit      | Tirumala Arikatla  | April 6th 2025 |                |
+
 
 **7. Settings Icon and Pharmacy Directory**
 
