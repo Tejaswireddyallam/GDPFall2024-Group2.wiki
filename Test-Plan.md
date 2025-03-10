@@ -70,22 +70,22 @@ Functional requirements grouped into related features
 
 | Feature description | List of functional requirements|
 |------|------------------------|
-| User Registration and User Login    | FR 1.1|
-| Professional Dashboard (Main Home Page)    | FR 2.1|
-| Doctor Search and Appointment Booking    | FR 3.1|
-| Confirmation Emails and Reminders    | FR 4.1|
-| Medical Records Storage and Prescription Management    | FR 5.1|
-| Real-Time Video and Audio Consultation    | FR 6.1|
-| Settings Icon and Pharmacy Directory    | FR 7.1|
+| User Registration and User Login | FR 1.1, FR 1.2, FR 1.3, FR 1.4, FR 1.5, FR 1.6, FR 1.7 |
+| Professional Dashboard (Main Home Page)    | FR 2.1, FR 2.2|
+| Doctor Search and Appointment Booking | FR 3.1, FR 3.2, FR 3.3, FR 3.4 ,FR 3.5|
+| Confirmation Emails and Reminders | FR 4.1, FR 4.2, FR 4.3, FR 4.4, FR 4.5 |
+| Medical Records Storage and Prescription Management | FR 5.1, FR 5.2, FR 5.3, FR 5.4, FR 5.5,FR 5.6 |
+| Real-Time Video and Audio Consultation    | FR 6.1, FR 6.2|
+| Settings Icon and Pharmacy Directory | FR 7.1, FR 7.2, FR 7.3, FR 7.4, FR 7.5 |
 
 #
 ### Features not to be tested
 | Feature description| List of functional requirements| Rationale|
 |------------------------|------------------------------------------------------------------|----------|
-| Doctor’s specialty and qualification validation| |The system can allow doctors to update their qualifications and specialties, but it cannot automatically verify if the entered details are genuine and certified.|
-|Secure storage of medical records||Security testing for medical records involves penetration testing and compliance validation (e.g., HIPAA), which requires specialized security tools and expertise.|
-|Pharmacy list accuracy||While the system can display a list of pharmacies, verifying the accuracy and real-time availability of listed pharmacies requires external validation from third-party data sources.|
-| Performance Testing ||If application is fully developed and there are less users accessing application this testing is not required.|
+| Doctor’s specialty and qualification validation|FR 3.5 |The system can allow doctors to update their qualifications and specialties, but it cannot automatically verify if the entered details are genuine and certified.|
+|Secure storage of medical records|FR 5.6|Security testing for medical records involves penetration testing and compliance validation (e.g., HIPAA), which requires specialized security tools and expertise.|
+|Pharmacy list accuracy|FR 7.5|While the system can display a list of pharmacies, verifying the accuracy and real-time availability of listed pharmacies requires external validation from third-party data sources.|
+| Performance Testing |Performance|If application is fully developed and there are less users accessing application this testing is not required.|
 #
 ### Approach
 **Tools**
