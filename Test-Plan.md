@@ -122,12 +122,13 @@ Functional requirements grouped into related features
 
 **3. Doctor Search and Appointment Booking**
 
-| Requirement | Test Case Description                         | Test Type       | Person Responsible | Completed |
-|------------|---------------------------------------------|----------------|--------------------|-----------|
-| FR 3.1    |   | Unit|  Nikitha Sri Garapati |           |
-| FR 3.2    |   | Unit|                       |           |
-| FR 3.3    |           | Unit|                       |           |
-| FR 3.4    |                         | UI  |                       |           |
+| Requirement | Test Case Description                                          | Test Type | Person Responsible      | Completed       | Test Case Sheet |
+|------------|----------------------------------------------------------------|-----------|------------------------|----------------|----------------|
+| FR 3.1     | Test the doctor search functionality for patient                     | Unit      | Nikitha Sri Garapati   | March 7th 2025 |                |
+| FR 3.2     | Test the book appointment functionality for patient                  | Unit      | Nikitha Sri Garapati   | March 7th 2025 |                |
+| FR 3.3     | Test the cancel and reschedule appointment functionality for patient | Unit      | Nikitha Sri Garapati   | March 31st 2025 |                |
+| FR 3.4     | Test the cancel and reschedule appointment functionality for doctor  | Unit      | Nikitha Sri Garapati   | March 7th 2025  |                |
+
 
 **4. Confirmation Emails and Reminders**
 
