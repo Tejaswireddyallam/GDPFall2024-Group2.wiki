@@ -46,3 +46,4 @@ This will have the documentation related to Telemedicine Application.The below a
       * [Client Meeting Minutes 2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Client-Meeting-Minutes-II(GDP%E2%80%902))
  * Test Plans
       * [Test Plan](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Test-Plan)
+ * [User Documentation](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/User-Documentation)
