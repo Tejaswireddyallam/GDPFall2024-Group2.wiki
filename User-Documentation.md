@@ -24,5 +24,40 @@
 * Click Edit and update details
 * Click **Save Profile**
 
-### 
+![image](https://github.com/user-attachments/assets/ff4354ec-1539-4c6b-b5b3-719fa8d580cb)
+![image](https://github.com/user-attachments/assets/58dff521-c883-48b1-9387-82270d70dc72)
+
+
+### 4.Search Doctors
+* After successful login with patient
+* Click on **Doctor** tile
+* Search by **specialization or Name**
+* Click **Enter**
+
+![image](https://github.com/user-attachments/assets/a7464f3b-3df0-4c5f-9a2a-f961cd6d0575)
+![image](https://github.com/user-attachments/assets/69f9ef22-3325-4e3e-b020-192b1c253a77)
+
+### 5.Schedule Doctors Appointment
+* After successful login with patient and doctor search
+* Click Get Appointment
+* Select Date and Time
+* Click Confirm Appointment
+
+![image](https://github.com/user-attachments/assets/3141cfeb-3456-4bea-b3b6-0c291df5e48e)
+
+### 6.View Appointments
+* After successful login with patient
+* Click Appointments Tile
+
+![image](https://github.com/user-attachments/assets/87afa875-bf29-4dcf-b3f5-c0aeab2e618a)
+![image](https://github.com/user-attachments/assets/a28b5647-e53a-427b-859f-02e593bc669b)
+
+### 7.Accept, Reschedule and cancel appointments by doctors
+* After successful login with doctor
+* Click Appointments tile
+* Check appointments and click accept/cancel/reschedule
+
+![image](https://github.com/user-attachments/assets/0c30b37b-3ffe-471a-9b9d-c29e65122117)
+ 
+
 
