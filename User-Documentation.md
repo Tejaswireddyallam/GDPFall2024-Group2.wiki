@@ -73,6 +73,27 @@
 ![image](https://github.com/user-attachments/assets/1f5b7e9e-0f46-4873-b459-6a3d468f50c5)
 ![image](https://github.com/user-attachments/assets/40595555-d0fb-4e73-93fc-332d8cf11f89)
 
+### 8.View/Upload Medical Records
+* After successful login with patient
+* Click Medical record tile
+* Click upload for uploading file
+
+### 9.View/Upload Prescriptions
+* After successful login with patient/doctor
+* Once after the appointment is finished click chat for sending and receiving prescriptions
+
+![image](https://github.com/user-attachments/assets/64ee9647-e6ca-4f42-9f41-9241b13b597c)
+![image](https://github.com/user-attachments/assets/55b3ae17-d437-4b43-b8c3-9e79cf396b4b)
+
+### 10.Video Conversation
+* After successful login with patient/doctor
+* Click appointments
+* Click start 
+
+### Email Confirmations
+
+
+
 
 
 
