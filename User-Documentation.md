@@ -39,25 +39,40 @@
 
 ### 5.Schedule Doctors Appointment
 * After successful login with patient and doctor search
-* Click Get Appointment
-* Select Date and Time
-* Click Confirm Appointment
+* Click **Get Appointment**
+* Select **Date and Time**
+* Click **Confirm Appointment**
 
 ![image](https://github.com/user-attachments/assets/3141cfeb-3456-4bea-b3b6-0c291df5e48e)
 
 ### 6.View Appointments
 * After successful login with patient
-* Click Appointments Tile
+* Click **Appointments** Tile
 
 ![image](https://github.com/user-attachments/assets/87afa875-bf29-4dcf-b3f5-c0aeab2e618a)
 ![image](https://github.com/user-attachments/assets/a28b5647-e53a-427b-859f-02e593bc669b)
 
 ### 7.Accept, Reschedule and cancel appointments by doctors
 * After successful login with doctor
-* Click Appointments tile
+* Click **Appointments** tile
 * Check appointments and click accept/cancel/reschedule
 
 ![image](https://github.com/user-attachments/assets/0c30b37b-3ffe-471a-9b9d-c29e65122117)
  
+### 7.Reschedule and cancel appointments by patients
+* After successful login with patient
+* Click **Appointments** tile
+* Check appointments and click accept/cancel/reschedule
+
+![image](https://github.com/user-attachments/assets/ac5350a1-70e9-4162-be0c-341d929c27b0)
+
+### 8.View Pharmacieslist
+* After successful login with patient/doctor
+* Click **Pharmacy** Tile
+
+![image](https://github.com/user-attachments/assets/1f5b7e9e-0f46-4873-b459-6a3d468f50c5)
+![image](https://github.com/user-attachments/assets/40595555-d0fb-4e73-93fc-332d8cf11f89)
+
+
 
 
