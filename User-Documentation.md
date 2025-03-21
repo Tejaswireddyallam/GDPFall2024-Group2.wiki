@@ -106,6 +106,8 @@
 * Check emails
 * Reschedule/Cancel Appointment and check Email
 
+![file_2025-03-21_18 20 58](https://github.com/user-attachments/assets/6ccce6f0-ab5b-42a1-8531-95cec27d394a)
+
 ### 12.Reminder Notification
 * After successful login with patient
 * After Scheduling Appointment
