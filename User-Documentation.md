@@ -90,13 +90,13 @@
 * Click appointments
 * Click start 
 
-### Email Confirmations
+### 11.Email Confirmations
 * After successful login with patient
 * After Scheduling Appointment
 * Check emails
 * Reschedule/Cancel Appointment and check Email
 
-### Reminder Notification
+### 12.Reminder Notification
 * After successful login with patient
 * After Scheduling Appointment
 * Before 24hrs of Appointment check Email
