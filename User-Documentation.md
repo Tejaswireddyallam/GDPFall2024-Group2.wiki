@@ -17,6 +17,16 @@
 ![image](https://github.com/user-attachments/assets/c3228f00-ef1d-4f61-98b5-7fed2c9295bb)
 
 
+### 3.Foget Password
+* Click **get started**
+* Enter **Email**
+* Check **patient or doctor** role accordingly
+* Click **Forget password** 
+* Email will be sent to registered mail id
+
+![image](https://github.com/user-attachments/assets/9b453449-bfef-42b2-acc5-6cf2bd684f07)
+
+
 ### 3.View User Profile and Edit Profile
 * After successful login
 * Click **Settings**
@@ -100,6 +110,9 @@
 * After successful login with patient
 * After Scheduling Appointment
 * Before 24hrs of Appointment check Email
+
+![file_2025-03-21_18 31 01](https://github.com/user-attachments/assets/7a5dc591-4da8-4f70-9610-91dd5bc3e209)
+
 
 
 
