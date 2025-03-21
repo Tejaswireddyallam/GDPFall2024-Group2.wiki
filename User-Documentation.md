@@ -27,7 +27,7 @@
 ![image](https://github.com/user-attachments/assets/9b453449-bfef-42b2-acc5-6cf2bd684f07)
 
 
-### 3.View User Profile and Edit Profile
+### 4.View User Profile and Edit Profile
 * After successful login
 * Click **Settings**
 * Click **Edit Profile**
@@ -38,7 +38,7 @@
 ![image](https://github.com/user-attachments/assets/58dff521-c883-48b1-9387-82270d70dc72)
 
 
-### 4.Search Doctors
+### 5.Search Doctors
 * After successful login with patient
 * Click on **Doctor** tile
 * Search by **specialization or Name**
@@ -47,7 +47,7 @@
 ![image](https://github.com/user-attachments/assets/a7464f3b-3df0-4c5f-9a2a-f961cd6d0575)
 ![image](https://github.com/user-attachments/assets/69f9ef22-3325-4e3e-b020-192b1c253a77)
 
-### 5.Schedule Doctors Appointment
+### 6.Schedule Doctors Appointment
 * After successful login with patient and doctor search
 * Click **Get Appointment**
 * Select **Date and Time**
@@ -55,52 +55,52 @@
 
 ![image](https://github.com/user-attachments/assets/3141cfeb-3456-4bea-b3b6-0c291df5e48e)
 
-### 6.View Appointments
+### 7.View Appointments
 * After successful login with patient
 * Click **Appointments** Tile
 
 ![image](https://github.com/user-attachments/assets/87afa875-bf29-4dcf-b3f5-c0aeab2e618a)
 ![image](https://github.com/user-attachments/assets/a28b5647-e53a-427b-859f-02e593bc669b)
 
-### 7.Accept, Reschedule and cancel appointments by doctors
+### 8.Accept, Reschedule and cancel appointments by doctors
 * After successful login with doctor
 * Click **Appointments** tile
 * Check appointments and click accept/cancel/reschedule
 
 ![image](https://github.com/user-attachments/assets/0c30b37b-3ffe-471a-9b9d-c29e65122117)
  
-### 7.Reschedule and cancel appointments by patients
+### 9.Reschedule and cancel appointments by patients
 * After successful login with patient
 * Click **Appointments** tile
 * Check appointments and click accept/cancel/reschedule
 
 ![image](https://github.com/user-attachments/assets/ac5350a1-70e9-4162-be0c-341d929c27b0)
 
-### 8.View Pharmacieslist
+### 10.View Pharmacieslist
 * After successful login with patient/doctor
 * Click **Pharmacy** Tile
 
 ![image](https://github.com/user-attachments/assets/1f5b7e9e-0f46-4873-b459-6a3d468f50c5)
 ![image](https://github.com/user-attachments/assets/40595555-d0fb-4e73-93fc-332d8cf11f89)
 
-### 8.View/Upload Medical Records
+### 11.View/Upload Medical Records
 * After successful login with patient
 * Click Medical record tile
 * Click upload for uploading file
 
-### 9.View/Upload Prescriptions
+### 12.View/Upload Prescriptions
 * After successful login with patient/doctor
 * Once after the appointment is finished click chat for sending and receiving prescriptions
 
 ![image](https://github.com/user-attachments/assets/64ee9647-e6ca-4f42-9f41-9241b13b597c)
 ![image](https://github.com/user-attachments/assets/55b3ae17-d437-4b43-b8c3-9e79cf396b4b)
 
-### 10.Video Conversation
+### 13.Video Conversation
 * After successful login with patient/doctor
 * Click appointments
 * Click start 
 
-### 11.Email Confirmations
+### 14.Email Confirmations
 * After successful login with patient
 * After Scheduling Appointment
 * Check emails
@@ -108,7 +108,7 @@
 
 ![file_2025-03-21_18 20 58](https://github.com/user-attachments/assets/6ccce6f0-ab5b-42a1-8531-95cec27d394a)
 
-### 12.Reminder Notification
+### 15.Reminder Notification
 * After successful login with patient
 * After Scheduling Appointment
 * Before 24hrs of Appointment check Email
