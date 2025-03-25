@@ -6,3 +6,5 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 * Nikitha Sri Garapati
 * Asha Noorbasha
 * Tirumala Arikatla
+#
+## Requirements for deploying your code 
