@@ -2,6 +2,13 @@
 ## Overview
 The Telemedicine Application connects patients and doctors for online consultations. Users can register, book appointments, upload medical records, chat, and consult via video calls. The platform ensures security, scalability, and high availability.
 ## 1.Installation
+* Ensure you have a Railway account.
+* Navigate to the Railway dashboard and verify the backend deployment status.
+* The backend should be running at http://localhost:<port>
+* Download the mobile app from the official website.
+* Install the application by running the application in Android studio.
+* Open the app and proceed with registration.
+* Log in using your credentials to access features.
 #
 ## 2.Key Features
 * Secure user registration & login.
