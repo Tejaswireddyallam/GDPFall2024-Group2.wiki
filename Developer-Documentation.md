@@ -12,10 +12,10 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 * **Hosting**
     * **Railway**: For hosting the backend application.
 Development Tools
-     
-* **Visual Studio** : Platform used for backend project development, collaboration, and streamlined management.
-
-* **JUnit**: For unit testing of application components in Android Studio.
+    * **GitHub** : Used for version control.    
+    * **Visual Studio** : Platform used for backend project development, collaboration, and streamlined management.
+    * **Postman**: For API testing
+    * **JUnit**: For unit testing of application components in Android Studio.
 
 
 ## Directions to set up a development environment
