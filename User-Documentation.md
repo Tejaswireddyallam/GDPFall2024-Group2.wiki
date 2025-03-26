@@ -129,6 +129,16 @@ The Telemedicine Application connects patients and doctors for online consultati
 
 ## Troubleshooting
 
+| Issue                          | Solution |
+|--------------------------------|----------|
+| **Login issues?**              | Check if your email and password are correct. Reset your password if needed. |
+| **Didn’t receive a confirmation email?** | Check spam/junk folders. Ensure your email is correct in the profile settings. |
+| **Can’t upload a document?**   | Ensure the file format is supported (e.g., PDF, JPEG). Try a different file. |
+| **Appointment not showing?**   | Refresh the app or log out and log in again. Check your internet connection. |
+| **Video call not working?**    | Ensure your camera and microphone permissions are enabled. Restart the app and try again. |
+| **App crashing frequently?**   | Clear cache and restart the app. Ensure you have the latest version installed. |
+| **Unable to schedule an appointment?** | Ensure the selected doctor has available slots. Try a different time or date. |
+
 
 
 
