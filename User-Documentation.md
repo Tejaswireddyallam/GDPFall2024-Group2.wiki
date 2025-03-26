@@ -1,4 +1,16 @@
 ## Telemedicine Application
+## Overview
+The Telemedicine Application connects patients and doctors for online consultations. Users can register, book appointments, upload medical records, chat, and consult via video calls. The platform ensures security, scalability, and high availability.
+## 1.Installation
+#
+## 2.Key Features
+* Secure user registration & login.
+* Doctor search & appointment scheduling.
+* Video consultation and chat functionality.
+* Medical record & prescription uploads.
+* Automated email confirmations & reminders.
+#
+## 3.Step-by-step instructions for all function tasks.
 ### 1.User Registration
 * Click **get started**
 * Click **signup** link
@@ -114,6 +126,9 @@
 * Before 24hrs of Appointment check Email
 
 ![file_2025-03-21_18 31 01](https://github.com/user-attachments/assets/7a5dc591-4da8-4f70-9610-91dd5bc3e209)
+
+## Troubleshooting
+
 
 
 
