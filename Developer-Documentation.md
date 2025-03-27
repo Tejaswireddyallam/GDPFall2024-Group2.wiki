@@ -48,9 +48,9 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 #### MySQL
 - Set Up MySQL: Either use Railway's MySQL service or an external provider like AWS RDS or Google Cloud SQL. Ensure you have the connection details.
 
-## IDE Setup
+### 3.IDE Setup
 
-### Android Studio
+#### Android Studio
 1. **Download and Install**: Visit the Android Studio website, download the latest version, and follow the installation instructions.
 2. **SDK Setup**: Ensure you have the necessary SDKs installed, particularly for the Android version that we are targeting (**API 34**).
 3. **Import Project**:
@@ -58,7 +58,7 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
    - Select "Open an existing Android Studio project."
    - Navigate to your project directory and select the `build.gradle` file.
 
-### Node.js with Express.js
+#### Node.js with Express.js
 1. **Install Node.js**: Download and install Node.js from the official website.
 2. **IDE**: Use Visual Studio Code or any preferred IDE with Node.js support.
 3. **Initialize Project**:
@@ -67,13 +67,13 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
    cd Telemedicine-backend
    ```
 
-### Running Commands:
+#### Running Commands:
 ```sh
 npm install
 npm start or node server.js
 ```
 
-### Android Application
+### 4.Android Application
 
 #### Create Android Virtual Device (AVD)
 1. **Create AVD**: In Android Studio, go to **Tools > AVD Manager > Create Virtual Device**.
