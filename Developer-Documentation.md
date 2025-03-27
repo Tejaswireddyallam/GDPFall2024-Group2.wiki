@@ -1,7 +1,7 @@
-## Project Overview
+## 1.Project Overview
 The application mainly aims to enhance telemedicine efficiency by integrating consultations, prescriptions, and medical records into a unified application, improving access, management, and security.
 
-## Tools/Services Used
+## 2.Tools/Services Used
 
 ### Backend
 - **Node.js**: Utilized for dependency management and application execution in the backend.
@@ -21,9 +21,9 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 - **Postman**: For API testing.
 - **JUnit**: For unit testing of application components in Android Studio.
 
-## Directions to Set Up a Development Environment
+## 3.Directions to Set Up a Development Environment
 
-### 1. Prerequisites
+### 3.1. Prerequisites
 - **Visual Studio Code**: [Download Visual Studio Code](https://code.visualstudio.com/download)
 - **Node.js**: [Download Node.js](https://nodejs.org/en)
 - **Firebase**: [Access Firebase](https://console.firebase.google.com)
@@ -31,7 +31,7 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 - **Android Studio**: [Download Android Studio](https://developer.android.com/studio/archive)
 - **TiDB Cloud**: [Login to TiDB Cloud](https://auth.tidbcloud.com/login)
 
-### 2. Account Creation and Credential Setup
+### 3.2. Account Creation and Credential Setup
 
 #### Firebase
 1. Create a Firebase Project: Go to the Firebase Console, click "Add project," and follow the prompts.
@@ -48,7 +48,7 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 #### MySQL
 - Set Up MySQL: Either use Railway's MySQL service or an external provider like AWS RDS or Google Cloud SQL. Ensure you have the connection details.
 
-### 3.IDE Setup
+### 3.3 IDE Setup
 
 #### Android Studio
 1. **Download and Install**: Visit the Android Studio website, download the latest version, and follow the installation instructions.
