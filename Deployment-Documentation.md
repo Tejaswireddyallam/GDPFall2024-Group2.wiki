@@ -76,12 +76,12 @@ Link your GitHub account to Railway to allow access to your Telemedicine reposit
 - Specify the build command:  
   ```sh
   npm install
-```
--Set the start command
-```
-node index.js
-```
--
+
+- Set the start command
+   ```
+  node index.js
+   ```
+
 ### 6.Set Up Custom Domain (Optional) 
 * Configure a custom domain if desired.
 * Set up SSL for secure data transmission.
