@@ -1,49 +1,113 @@
 ## Project Overview
 The application mainly aims to enhance telemedicine efficiency by integrating consultations, prescriptions, and medical records into a unified application, improving access, management, and security.
 
-## Tools/services used
-* **Backend**
-     * **Node.js**: Utilized for dependency management and application execution in backend.
-     * **Tidb Cloud(MySQL)** : Used for creating tables in our application and storing data related to tables.
-     * **Firebase** : Utilized for efficient storage and management of records, including conversation-related data.
-     * **Google SMTP**: For email services.
-* **Frontend**
-    * **Android Studio** : Integrated development environment (IDE) for designing and developing the mobile application frontend.
-* **Hosting**
-    * **Railway**: For hosting the backend application.
-Development Tools
-    * **GitHub** : Used for version control.    
-    * **Visual Studio** : Platform used for backend project development, collaboration, and streamlined management.
-    * **Postman**: For API testing
-    * **JUnit**: For unit testing of application components in Android Studio.
+## Tools/Services Used
 
+### Backend
+- **Node.js**: Utilized for dependency management and application execution in the backend.
+- **TiDB Cloud (MySQL)**: Used for creating tables in our application and storing data related to tables.
+- **Firebase**: Utilized for efficient storage and management of records, including conversation-related data.
+- **Google SMTP**: For email services.
 
-## Directions to set up a development environment
+### Frontend
+- **Android Studio**: Integrated development environment (IDE) for designing and developing the mobile application frontend.
+
+### Hosting
+- **Railway**: For hosting the backend application.
+
+### Development Tools
+- **GitHub**: Used for version control.
+- **Visual Studio Code**: Platform used for backend project development, collaboration, and streamlined management.
+- **Postman**: For API testing.
+- **JUnit**: For unit testing of application components in Android Studio.
+
+## Directions to Set Up a Development Environment
+
 ### 1. Prerequisites
-* Visual Studio : [Link to download visual studio](https://code.visualstudio.com/download)
-* Node.js : [Link to download node.js](https://nodejs.org/en)
-* Firebase : [Access firebase from here](https://console.firebase.google.com)
-* Java SDK : [Link to download Java SDK](https://www.oracle.com/in/java/technologies/downloads/#jdk23-windows)
-* Android Studio : [Link to download Android Studio](https://developer.android.com/studio/archive)
-* TidbCloud : [Click to login to Tidbcloud](https://auth.tidbcloud.com/login?state=hKFo2SBQTE9rME5tT0hseWh3NUJybXZTZGEtbWlFYzlHLXl6MKFupWxvZ2luo3RpZNkgZWNPZjRYZmtMX0hFenZEdDM1czAtRWZ5Qm1QdWZEM3mjY2lk2SA2SVp0aENmbVJLSVBFblFTVDhhRGJ0TTdTR2RNbmlSbA&client=6IZthCfmRKIPEnQST8aDbtM7SGdMniRl&protocol=oauth2&response_type=token%20id_token&redirect_uri=https%3A%2F%2Ftidbcloud.com%2Fauth_redirect%3Fprev%3D%2F&scope=openid%20email&nonce=DshFHGdJ51Hb7DlXvXyk7OlwkV~VaoJi&auth0Client=eyJuYW1lIjoiYXV0aDAuanMiLCJ2ZXJzaW9uIjoiOS4xOS4xIn0%3D)
+- **Visual Studio Code**: [Download Visual Studio Code](https://code.visualstudio.com/download)
+- **Node.js**: [Download Node.js](https://nodejs.org/en)
+- **Firebase**: [Access Firebase](https://console.firebase.google.com)
+- **Java SDK**: [Download Java SDK](https://www.oracle.com/in/java/technologies/downloads/#jdk23-windows)
+- **Android Studio**: [Download Android Studio](https://developer.android.com/studio/archive)
+- **TiDB Cloud**: [Login to TiDB Cloud](https://auth.tidbcloud.com/login)
 
+### 2. Account Creation and Credential Setup
 
-## Directions to run the code for testing
-### 1.Run backend server in visual code
-* Open Backend files in visual studio
-* Open a new terminal-> Click on 3 dots on top of visual studio -> Click Terminal -> Click New Terminal
-```
+#### Firebase
+1. Create a Firebase Project: Go to the Firebase Console, click "Add project," and follow the prompts.
+2. Download Service Account Key: Navigate to **Project Settings > Service Accounts > Generate new private key**. Save this JSON file securely.
+
+#### Google SMTP
+1. Enable Less Secure Apps: Go to your Google Account settings, under "Security," enable "Less secure app access."
+2. Create an App Password: If using 2-Step Verification, generate an app password for your email account.
+
+#### Railway
+1. Sign Up: Use your GitHub account to sign up for Railway.
+2. Link GitHub Repository: Connect your Telemedicine repository to Railway.
+
+#### MySQL
+- Set Up MySQL: Either use Railway's MySQL service or an external provider like AWS RDS or Google Cloud SQL. Ensure you have the connection details.
+
+## IDE Setup
+
+### Android Studio
+1. **Download and Install**: Visit the Android Studio website, download the latest version, and follow the installation instructions.
+2. **SDK Setup**: Ensure you have the necessary SDKs installed, particularly for the Android version that we are targeting (**API 34**).
+3. **Import Project**:
+   - Open Android Studio.
+   - Select "Open an existing Android Studio project."
+   - Navigate to your project directory and select the `build.gradle` file.
+
+### Node.js with Express.js
+1. **Install Node.js**: Download and install Node.js from the official website.
+2. **IDE**: Use Visual Studio Code or any preferred IDE with Node.js support.
+3. **Initialize Project**:
+   ```sh
+   git clone <git_repo_url>
+   cd Telemedicine-backend
+   ```
+
+### Running Commands:
+```sh
 npm install
-npm dev run
+npm start or node server.js
 ```
-### 2.Run front end application in Android Studio
-* Start Virtual device in android studio
-* Click run 
 
-### 3. Run Unit tests in Android Studio
-* Navigate to tests folder in Android studio
-* Select the test to run
-* Click run
+### Android Application
 
+#### Create Android Virtual Device (AVD)
+1. **Create AVD**: In Android Studio, go to **Tools > AVD Manager > Create Virtual Device**.
+2. **Configure AVD**: Select a device definition, system image, and configure hardware settings.
+3. **Build and Run**:
+   - Connect a physical device or use an emulator.
+   - Click the "Run" button in Android Studio or use the command:
+     ```sh
+     ./gradlew installDebug
+     ```
 
+#### Generate APK
+1. Run the command to generate the APK:
+   ```sh
+   ./gradlew assembleDebug
+   ```
+2. The APK will be generated in `app/build/outputs/apk/debug/`.
 
+## Directions to Run the Code for Testing
+
+### 1. Run Backend Server in Visual Studio Code
+- Open backend files in Visual Studio Code.
+- Open a new terminal: Click on **three dots on top of Visual Studio Code > Terminal > New Terminal**.
+
+```sh
+npm install
+npm run dev
+```
+
+### 2. Run Frontend Application in Android Studio
+- Start a Virtual Device in Android Studio.
+- Click "Run."
+
+### 3. Run Unit Tests in Android Studio
+- Navigate to the `tests` folder in Android Studio.
+- Select the test to run.
+- Click "Run."
