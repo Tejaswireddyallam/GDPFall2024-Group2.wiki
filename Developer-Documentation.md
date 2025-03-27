@@ -34,16 +34,16 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 ### 3.2. Account Creation and Credential Setup
 
 #### Firebase
-1. Create a Firebase Project: Go to the Firebase Console, click "Add project," and follow the prompts.
-2. Download Service Account Key: Navigate to **Project Settings > Service Accounts > Generate new private key**. Save this JSON file securely.
+* Create a Firebase Project: Go to the Firebase Console, click "Add project," and follow the prompts.
+* Download Service Account Key: Navigate to **Project Settings > Service Accounts > Generate new private key**. Save this JSON file securely.
 
 #### Google SMTP
-1. Enable Less Secure Apps: Go to your Google Account settings, under "Security," enable "Less secure app access."
-2. Create an App Password: If using 2-Step Verification, generate an app password for your email account.
+* Enable Less Secure Apps: Go to your Google Account settings, under "Security," enable "Less secure app access."
+* Create an App Password: If using 2-Step Verification, generate an app password for your email account.
 
 #### Railway
-1. Sign Up: Use your GitHub account to sign up for Railway.
-2. Link GitHub Repository: Connect your Telemedicine repository to Railway.
+* Sign Up: Use your GitHub account to sign up for Railway.
+* Link GitHub Repository: Connect your Telemedicine repository to Railway.
 
 #### MySQL
 - Set Up MySQL: Either use Railway's MySQL service or an external provider like AWS RDS or Google Cloud SQL. Ensure you have the connection details.
@@ -51,17 +51,17 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 ### 3.3 IDE Setup
 
 #### Android Studio
-1. **Download and Install**: Visit the Android Studio website, download the latest version, and follow the installation instructions.
-2. **SDK Setup**: Ensure you have the necessary SDKs installed, particularly for the Android version that we are targeting (**API 34**).
-3. **Import Project**:
+* **Download and Install**: Visit the Android Studio website, download the latest version, and follow the installation instructions.
+* **SDK Setup**: Ensure you have the necessary SDKs installed, particularly for the Android version that we are targeting (**API 34**).
+* **Import Project**:
    - Open Android Studio.
    - Select "Open an existing Android Studio project."
    - Navigate to your project directory and select the `build.gradle` file.
 
 #### Node.js with Express.js
-1. **Install Node.js**: Download and install Node.js from the official website.
-2. **IDE**: Use Visual Studio Code or any preferred IDE with Node.js support.
-3. **Initialize Project**:
+* **Install Node.js**: Download and install Node.js from the official website.
+* **IDE**: Use Visual Studio Code or any preferred IDE with Node.js support.
+* **Initialize Project**:
    ```sh
    git clone <git_repo_url>
    cd Telemedicine-backend
@@ -76,9 +76,9 @@ npm start or node server.js
 ### 4.Android Application
 
 #### Create Android Virtual Device (AVD)
-1. **Create AVD**: In Android Studio, go to **Tools > AVD Manager > Create Virtual Device**.
-2. **Configure AVD**: Select a device definition, system image, and configure hardware settings.
-3. **Build and Run**:
+* **Create AVD**: In Android Studio, go to **Tools > AVD Manager > Create Virtual Device**.
+* **Configure AVD**: Select a device definition, system image, and configure hardware settings.
+* **Build and Run**:
    - Connect a physical device or use an emulator.
    - Click the "Run" button in Android Studio or use the command:
      ```sh
@@ -86,15 +86,15 @@ npm start or node server.js
      ```
 
 #### Generate APK
-1. Run the command to generate the APK:
+* Run the command to generate the APK:
    ```sh
    ./gradlew assembleDebug
    ```
-2. The APK will be generated in `app/build/outputs/apk/debug/`.
+* The APK will be generated in `app/build/outputs/apk/debug/`.
 
-## Directions to Run the Code for Testing
+## 4.Directions to Run the Code for Testing
 
-### 1. Run Backend Server in Visual Studio Code
+### 4.1. Run Backend Server in Visual Studio Code
 - Open backend files in Visual Studio Code.
 - Open a new terminal: Click on **three dots on top of Visual Studio Code > Terminal > New Terminal**.
 
@@ -103,35 +103,35 @@ npm install
 npm run dev
 ```
 
-### 2. Run Frontend Application in Android Studio
+### 4.2. Run Frontend Application in Android Studio
 - Start a Virtual Device in Android Studio.
 - Click "Run."
 
-### 3. Run Unit Tests in Android Studio
+### 4.3. Run Unit Tests in Android Studio
 - Navigate to the `tests` folder in Android Studio.
 - Select the test to run.
 - Click "Run."
 
-## Modifying the Code to Use Custom Accounts
+## 5.Modifying the Code to Use Custom Accounts
 To allow developers to use their own accounts on the specified services, follow these steps:
 
 ### Firebase
-1. Create a Firebase project as described above.
-2. Replace the existing Firebase configuration in the project with your own credentials.
+* Create a Firebase project as described above.
+* Replace the existing Firebase configuration in the project with your own credentials.
    - Locate the Firebase configuration file (`google-services.json` for Android, `.env` or `config.js` for backend).
    - Update it with your project’s API key and database URL.
 
 ### Google SMTP
-1. Obtain your Google SMTP credentials.
-2. Update the `.env` file or configuration file in the backend with your email credentials:
+* Obtain your Google SMTP credentials.
+* Update the `.env` file or configuration file in the backend with your email credentials:
    ```sh
    SMTP_USER=your-email@gmail.com
    SMTP_PASS=your-app-password
    ```
 
 ### TiDB Cloud (MySQL)
-1. Sign up for TiDB Cloud and create a new database.
-2. Update your database connection details in the `.env` or `config.js` file:
+* Sign up for TiDB Cloud and create a new database.
+* Update your database connection details in the `.env` or `config.js` file:
    ```sh
    DB_HOST=your-database-host
    DB_USER=your-database-user
@@ -140,8 +140,8 @@ To allow developers to use their own accounts on the specified services, follow 
    ```
 
 ### Railway Hosting
-1. Create a new Railway project and link your GitHub repository.
-2. Set environment variables in Railway’s settings to match your own database and API configurations.
+* Create a new Railway project and link your GitHub repository.
+* Set environment variables in Railway’s settings to match your own database and API configurations.
 
 After making these changes, restart the backend and frontend applications to use your custom accounts successfully.
 
