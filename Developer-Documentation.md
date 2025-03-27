@@ -26,7 +26,7 @@ Development Tools
 * Java SDK : [Link to download Java SDK](https://www.oracle.com/in/java/technologies/downloads/#jdk23-windows)
 * Android Studio : [Link to download Android Studio](https://developer.android.com/studio/archive)
 * TidbCloud : [Click to login to Tidbcloud](https://auth.tidbcloud.com/login?state=hKFo2SBQTE9rME5tT0hseWh3NUJybXZTZGEtbWlFYzlHLXl6MKFupWxvZ2luo3RpZNkgZWNPZjRYZmtMX0hFenZEdDM1czAtRWZ5Qm1QdWZEM3mjY2lk2SA2SVp0aENmbVJLSVBFblFTVDhhRGJ0TTdTR2RNbmlSbA&client=6IZthCfmRKIPEnQST8aDbtM7SGdMniRl&protocol=oauth2&response_type=token%20id_token&redirect_uri=https%3A%2F%2Ftidbcloud.com%2Fauth_redirect%3Fprev%3D%2F&scope=openid%20email&nonce=DshFHGdJ51Hb7DlXvXyk7OlwkV~VaoJi&auth0Client=eyJuYW1lIjoiYXV0aDAuanMiLCJ2ZXJzaW9uIjoiOS4xOS4xIn0%3D)
-* Project Email : 
+
 
 ## Directions to run the code for testing
 ### 1.Run backend server in visual code
