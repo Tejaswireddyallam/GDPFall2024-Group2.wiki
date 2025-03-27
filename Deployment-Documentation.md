@@ -52,3 +52,46 @@ A suitable server or cloud hosting service is essential for deployment. Options 
   - Streamlined deployment from a **Git repository**.
 
 By ensuring all these components are properly set up, the Telemedicine backend application can be deployed efficiently, ensuring security, scalability, and a seamless user experience.
+#
+## Steps to Deploy the Telemedicine Application on Railway
+## Deploying Telemedicine Backend on Railway  
+
+### 1. Create a Railway Account  
+Sign up for an account on [Railway](https://railway.app/) using GitHub.  
+
+### 2. Connect GitHub Repository  
+Link your GitHub account to Railway to allow access to your Telemedicine repository.  
+
+### 3. Create a New Web Service  
+- Select **"New Web Service"** on the Railway dashboard.  
+- Choose your Telemedicine repository.  
+
+### 4. Configure Environment Variables  
+- Under **"Environment Variables,"** input all required environment variables, including:  
+  - **MySQL connection details**  
+  - **Google SMTP credentials**  
+  - **IP = (hosted URL)**  
+
+### 5. Select Build and Start Commands  
+- Specify the build command:  
+  ```sh
+  npm install
+```
+-Set the start command
+```
+node index.js
+```
+-
+### 6.Set Up Custom Domain (Optional) 
+* Configure a custom domain if desired.
+* Set up SSL for secure data transmission.
+
+### 7.Monitor the Deployment
+* Once deployed, Railway provides a live dashboard to monitor:
+   * Application logs
+   * Uptime
+   * Error reports
+
+### 8. Testing and Verification
+* Open the deployed URL to verify that the Telemedicine application is live and functional.
+* Test endpoints and API functionality as a final step.
