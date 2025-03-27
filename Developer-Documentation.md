@@ -111,3 +111,37 @@ npm run dev
 - Navigate to the `tests` folder in Android Studio.
 - Select the test to run.
 - Click "Run."
+
+## Modifying the Code to Use Custom Accounts
+To allow developers to use their own accounts on the specified services, follow these steps:
+
+### Firebase
+1. Create a Firebase project as described above.
+2. Replace the existing Firebase configuration in the project with your own credentials.
+   - Locate the Firebase configuration file (`google-services.json` for Android, `.env` or `config.js` for backend).
+   - Update it with your project’s API key and database URL.
+
+### Google SMTP
+1. Obtain your Google SMTP credentials.
+2. Update the `.env` file or configuration file in the backend with your email credentials:
+   ```sh
+   SMTP_USER=your-email@gmail.com
+   SMTP_PASS=your-app-password
+   ```
+
+### TiDB Cloud (MySQL)
+1. Sign up for TiDB Cloud and create a new database.
+2. Update your database connection details in the `.env` or `config.js` file:
+   ```sh
+   DB_HOST=your-database-host
+   DB_USER=your-database-user
+   DB_PASS=your-database-password
+   DB_NAME=your-database-name
+   ```
+
+### Railway Hosting
+1. Create a new Railway project and link your GitHub repository.
+2. Set environment variables in Railway’s settings to match your own database and API configurations.
+
+After making these changes, restart the backend and frontend applications to use your custom accounts successfully.
+
