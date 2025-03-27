@@ -8,7 +8,6 @@ The application mainly aims to enhance telemedicine efficiency by integrating co
 * Tirumala Arikatla
 #
 ## Requirements for deploying your code 
-## Telemedicine Backend Deployment Requirements
 
 To successfully deploy the Telemedicine backend application, the following components are required:
 
@@ -54,7 +53,7 @@ A suitable server or cloud hosting service is essential for deployment. Options 
 By ensuring all these components are properly set up, the Telemedicine backend application can be deployed efficiently, ensuring security, scalability, and a seamless user experience.
 #
 ## Steps to Deploy the Telemedicine Application on Railway
-## Deploying Telemedicine Backend on Railway  
+
 
 ### 1. Create a Railway Account  
 Sign up for an account on [Railway](https://railway.app/) using GitHub.  
