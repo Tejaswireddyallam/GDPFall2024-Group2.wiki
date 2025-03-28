@@ -1,3 +1,4 @@
+## Telemedicine Application - Group2 - Updated 03/28/2025
 ## 1.Project Overview
 The application mainly aims to enhance telemedicine efficiency by integrating consultations, prescriptions, and medical records into a unified application, improving access, management, and security.
 
