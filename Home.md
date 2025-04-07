@@ -49,3 +49,4 @@ This will have the documentation related to Telemedicine Application.The below a
  * [User Documentation](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/User-Documentation)
  * [Deployment Documentation](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Deployment-Documentation)
  * [Developer Documentation](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Developer-Documentation)
+ * [Burndown Checklist](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/wiki/Burndown-Checklist)
