@@ -22,6 +22,7 @@
 |-------------|-----------------------------------------------------|----------------------|-------------|
 | FR 2.1      | Test main home page functionality for doctor | Unit Testing        |             |
 | FR 2.2      | Test main home page functionality for patient    | Unit Testing         |             |
+| FR 7.1      | Test Update profile functionality for patients    | Unit Testing         |             |
 
 ### Completed(Untestable)
 ### Completed(Untested)
