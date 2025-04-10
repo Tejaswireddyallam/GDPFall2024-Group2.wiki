@@ -37,14 +37,14 @@
 ### Completed(Untestable)
 | Requirement | Description                                         |
 |-------------|-----------------------------------------------------|
-| FR 4.2      | Verify that an email is sent to the patient when a doctor accepts the appointment request.    | 
 | FR 5.2      | Verify that patients can view their past and recent prescriptions.    | 
 | FR 5.4      | Verify that the system stores medical data including lab reports and diagnostic images.    | 
 | FR 6.1     | Test real time audio and video consultation for patient    | 
 | FR 7.3      | Test Logout Functionality.    | 
 
 ### Completed(Untested)
-
-
+The below tests are manually tested but not automated.
+* secure connection between doctor and patient.
+* Verify that an email is sent to the patient when a doctor accepts the appointment request,Cancels and Reschedules.
 ### Uncompleted
-
+None
