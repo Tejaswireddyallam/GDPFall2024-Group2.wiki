@@ -20,15 +20,28 @@
 | FR 3.1     | Test the doctor search functionality for patient  | Unit Testing         |             |
 | FR 3.2     | Test the book appointment functionality for patient  | Unit Testing         |             |
 | FR 3.3     | Test the reschedule appointment functionality for patient  | Unit Testing         |             |
+| FR 5.1     | Test Upload  and prescriptions from Patient Profile  | Unit Testing         |             |
+| FR 5.3    | Verify that doctors can upload prescriptions for patients.  | Unit Testing         |             |
+| FR 7.1    | Test Update profile functionality for patients  | Unit Testing         |             |
+| FR 7.2    | Test Update profile functionality for Doctors  | Unit Testing         |             |
+| FR 7.4    | Test List of pharmacies from patient profile  | Unit Testing         |             |
 
 
 ### Completed(Has tests but needs more tests or fixes)
 | Requirement | Description                                         | Test Type            | Test Source |
 |-------------|-----------------------------------------------------|----------------------|-------------|
 | FR 2.2      | Test main home page functionality for patient    | Unit Testing         |             |
-| FR 7.1      | Test Update profile functionality for patients    | Unit Testing         |             |
+| FR 1.2      | Test the signup functionality for doctor with valid data   | Unit Testing         |             |
+| FR 1.6     | Test the login functionality for doctor with invalid data  | Unit Testing         |             |
 
 ### Completed(Untestable)
+| Requirement | Description                                         |
+|-------------|-----------------------------------------------------|
+| FR 4.2      | Verify that an email is sent to the patient when a doctor accepts the appointment request.    | 
+| FR 5.2      | Verify that patients can view their past and recent prescriptions.    | 
+| FR 5.4      | Verify that the system stores medical data including lab reports and diagnostic images.    | 
+| FR 6.1     | Test real time audio and video consultation for patient    | 
+| FR 7.3      | Test Logout Functionality.    | 
 ### Completed(Untested)
 ### Uncompleted
 
