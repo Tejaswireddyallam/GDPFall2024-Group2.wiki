@@ -11,7 +11,7 @@
 ### Completed(Completely tested and working)
 | Requirement | Description                                         | Test Type            | Test Source |
 |-------------|-----------------------------------------------------|----------------------|-------------|
-| FR 1.1      | Test the signup functionality for patient with valid data | Unit Testing        |             |
+| FR 1.1      | Test the signup functionality for patient with valid data | Unit Testing        | [TestcaseFR1.1](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/blob/main/Telemedicine/app/src/test/java/com/example/telemedicine/SignupActivityTest.java)            |
 | FR 1.3      | Test the signup functionality without valid data(without email)    | Unit Testing         |             |
 | FR 1.4      | Test Verification email upon signup                 | Automated UI testing |             |
 | FR 1.5      | Test Login functionality using patient credentials  | Unit Testing         |             |
