@@ -42,6 +42,9 @@
 | FR 5.4      | Verify that the system stores medical data including lab reports and diagnostic images.    | 
 | FR 6.1     | Test real time audio and video consultation for patient    | 
 | FR 7.3      | Test Logout Functionality.    | 
+
 ### Completed(Untested)
+
+
 ### Uncompleted
 
