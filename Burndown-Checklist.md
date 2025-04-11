@@ -31,8 +31,8 @@
 | Requirement | Description                                         | Test Type            | Test Source |
 |-------------|-----------------------------------------------------|----------------------|-------------|
 | FR 2.2      | Test main home page functionality for patient    | Unit Testing         | [TestcaseFR2.2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/blob/main/Telemedicine/app/src/test/java/com/example/telemedicine/DashboardActivityTest.java)            |
-| FR 1.2      | Test the signup functionality for doctor with valid data   | Unit Testing         |             |
-| FR 1.6     | Test the login functionality for doctor with invalid data  | Unit Testing         |             |
+| FR 1.2      | Test the signup functionality for doctor with valid data   | Unit Testing         | [TestcaseFR1.2](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/blob/main/Telemedicine/app/src/test/java/com/example/telemedicine/DoctorSignupActivityTest.java)            |
+| FR 1.6     | Test the login functionality for doctor with invalid data  | Unit Testing         |  [TestcaseFR1.6](https://github.com/Tejaswireddyallam/GDPFall2024-Group2/blob/main/Telemedicine/app/src/test/java/com/example/telemedicine/DoctorloginActivity.java)           |
 
 ### Completed(Untestable)
 | Requirement | Description                                         |
